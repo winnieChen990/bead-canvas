@@ -1,0 +1,1751 @@
+[
+  {
+    "brand": "Artkal",
+    "code": "S01",
+    "name_zh": "White",
+    "hex": "#FFFFFF",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S77",
+    "name_zh": "Ghost White",
+    "hex": "#EFEFEF",
+    "rgb": {
+      "r": 239,
+      "g": 239,
+      "b": 239
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S78",
+    "name_zh": "Ash Gray",
+    "hex": "#D1D1D1",
+    "rgb": {
+      "r": 209,
+      "g": 209,
+      "b": 209
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S79",
+    "name_zh": "Light Gray / [Gray 1]",
+    "hex": "#BBBCBC",
+    "rgb": {
+      "r": 187,
+      "g": 188,
+      "b": 188
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S07",
+    "name_zh": "Gray / [Gray 2]",
+    "hex": "#9B9B9B",
+    "rgb": {
+      "r": 155,
+      "g": 155,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S43",
+    "name_zh": "Dark Gray / [Gray 3]",
+    "hex": "#767777",
+    "rgb": {
+      "r": 118,
+      "g": 119,
+      "b": 119
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S89",
+    "name_zh": "Charcoal Gray / [Gray 4]",
+    "hex": "#484949",
+    "rgb": {
+      "r": 72,
+      "g": 73,
+      "b": 73
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S69",
+    "name_zh": "Mine Shaft",
+    "hex": "#23282B",
+    "rgb": {
+      "r": 35,
+      "g": 40,
+      "b": 43
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S13",
+    "name_zh": "Black",
+    "hex": "#000000",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S42",
+    "name_zh": "Silver",
+    "hex": "#A09F9D",
+    "rgb": {
+      "r": 160,
+      "g": 159,
+      "b": 157
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S41",
+    "name_zh": "Copper",
+    "hex": "#9A5516",
+    "rgb": {
+      "r": 154,
+      "g": 85,
+      "b": 22
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S63",
+    "name_zh": "Metallic Gold",
+    "hex": "#4C5914",
+    "rgb": {
+      "r": 76,
+      "g": 89,
+      "b": 20
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S52",
+    "name_zh": "Picasso",
+    "hex": "#F2F0A1",
+    "rgb": {
+      "r": 242,
+      "g": 240,
+      "b": 161
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S29",
+    "name_zh": "Pastel Yellow",
+    "hex": "#F6EB61",
+    "rgb": {
+      "r": 246,
+      "g": 235,
+      "b": 97
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S14",
+    "name_zh": "Sandstorm",
+    "hex": "#FAE053",
+    "rgb": {
+      "r": 250,
+      "g": 224,
+      "b": 83
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S27",
+    "name_zh": "Yellow",
+    "hex": "#FFD100",
+    "rgb": {
+      "r": 255,
+      "g": 209,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S48",
+    "name_zh": "Corn",
+    "hex": "#FFC72C",
+    "rgb": {
+      "r": 255,
+      "g": 199,
+      "b": 44
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S86",
+    "name_zh": "Goldenrod",
+    "hex": "#EAAA00",
+    "rgb": {
+      "r": 234,
+      "g": 170,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S90",
+    "name_zh": "Pastel orange",
+    "hex": "#FFC56E",
+    "rgb": {
+      "r": 255,
+      "g": 197,
+      "b": 110
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S03",
+    "name_zh": "Tangerine",
+    "hex": "#F6AD4C",
+    "rgb": {
+      "r": 246,
+      "g": 173,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S39",
+    "name_zh": "Yellow Orange",
+    "hex": "#ED8B00",
+    "rgb": {
+      "r": 237,
+      "g": 139,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S56",
+    "name_zh": "Bright Carrot",
+    "hex": "#FF6A13",
+    "rgb": {
+      "r": 255,
+      "g": 106,
+      "b": 19
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S04",
+    "name_zh": "Orange",
+    "hex": "#FF671F",
+    "rgb": {
+      "r": 255,
+      "g": 103,
+      "b": 31
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S66",
+    "name_zh": "Blaze Orange",
+    "hex": "#F4633A",
+    "rgb": {
+      "r": 244,
+      "g": 99,
+      "b": 58
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S87",
+    "name_zh": "Coral Red",
+    "hex": "#FF6D6A",
+    "rgb": {
+      "r": 255,
+      "g": 109,
+      "b": 106
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S02",
+    "name_zh": "Burning Sand",
+    "hex": "#FFA38B",
+    "rgb": {
+      "r": 255,
+      "g": 163,
+      "b": 139
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S50",
+    "name_zh": "Mandys Pink",
+    "hex": "#FAAA8D",
+    "rgb": {
+      "r": 250,
+      "g": 170,
+      "b": 141
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S35",
+    "name_zh": "Mona Lisa",
+    "hex": "#F7CED7",
+    "rgb": {
+      "r": 247,
+      "g": 206,
+      "b": 215
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S28",
+    "name_zh": "Lily Pink",
+    "hex": "#EAB8E4",
+    "rgb": {
+      "r": 234,
+      "g": 184,
+      "b": 228
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S40",
+    "name_zh": "Carnation Pink",
+    "hex": "#F1A7DC",
+    "rgb": {
+      "r": 241,
+      "g": 167,
+      "b": 220
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S06",
+    "name_zh": "Raspberry Pink",
+    "hex": "#EC86D0",
+    "rgb": {
+      "r": 236,
+      "g": 134,
+      "b": 208
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S25",
+    "name_zh": "Hot Pink",
+    "hex": "#FF34B3",
+    "rgb": {
+      "r": 255,
+      "g": 52,
+      "b": 179
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S26",
+    "name_zh": "Magenta",
+    "hex": "#DB2152",
+    "rgb": {
+      "r": 219,
+      "g": 33,
+      "b": 82
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S05",
+    "name_zh": "Tall Poppy",
+    "hex": "#E10600",
+    "rgb": {
+      "r": 225,
+      "g": 6,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S34",
+    "name_zh": "Red",
+    "hex": "#BA0C2F",
+    "rgb": {
+      "r": 186,
+      "g": 12,
+      "b": 47
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S58",
+    "name_zh": "Paprika",
+    "hex": "#A50034",
+    "rgb": {
+      "r": 165,
+      "g": 0,
+      "b": 52
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S38",
+    "name_zh": "Burgundy",
+    "hex": "#AB2556",
+    "rgb": {
+      "r": 171,
+      "g": 37,
+      "b": 86
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S49",
+    "name_zh": "Mulberry Wood",
+    "hex": "#72195F",
+    "rgb": {
+      "r": 114,
+      "g": 25,
+      "b": 95
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S88",
+    "name_zh": "Dark Pink",
+    "hex": "#DA1884",
+    "rgb": {
+      "r": 218,
+      "g": 24,
+      "b": 132
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S67",
+    "name_zh": "Vanilla",
+    "hex": "#F3CFB3",
+    "rgb": {
+      "r": 243,
+      "g": 207,
+      "b": 179
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S18",
+    "name_zh": "Sand",
+    "hex": "#CC9966",
+    "rgb": {
+      "r": 204,
+      "g": 153,
+      "b": 102
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S65",
+    "name_zh": "Canary",
+    "hex": "#F3EA5D",
+    "rgb": {
+      "r": 243,
+      "g": 234,
+      "b": 93
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S46",
+    "name_zh": "Bright Green",
+    "hex": "#73D33C",
+    "rgb": {
+      "r": 115,
+      "g": 211,
+      "b": 60
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S08",
+    "name_zh": "Emerald",
+    "hex": "#24DE5B",
+    "rgb": {
+      "r": 36,
+      "g": 222,
+      "b": 91
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S61",
+    "name_zh": "Key Lemon Pie",
+    "hex": "#CEDC00",
+    "rgb": {
+      "r": 206,
+      "g": 220,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S70",
+    "name_zh": "Dark Algae",
+    "hex": "#9BBC11",
+    "rgb": {
+      "r": 155,
+      "g": 188,
+      "b": 17
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S80",
+    "name_zh": "Dark Olive",
+    "hex": "#999B30",
+    "rgb": {
+      "r": 153,
+      "g": 155,
+      "b": 48
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S55",
+    "name_zh": "Pistachio",
+    "hex": "#ADDC91",
+    "rgb": {
+      "r": 173,
+      "g": 220,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S21",
+    "name_zh": "Pastel Green",
+    "hex": "#87D839",
+    "rgb": {
+      "r": 135,
+      "g": 216,
+      "b": 57
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S20",
+    "name_zh": "Green",
+    "hex": "#249E6B",
+    "rgb": {
+      "r": 36,
+      "g": 158,
+      "b": 107
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S71",
+    "name_zh": "Jade Green",
+    "hex": "#00852B",
+    "rgb": {
+      "r": 0,
+      "g": 133,
+      "b": 43
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S62",
+    "name_zh": "Green Tea",
+    "hex": "#007C58",
+    "rgb": {
+      "r": 0,
+      "g": 124,
+      "b": 88
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S09",
+    "name_zh": "Dark Green",
+    "hex": "#00685E",
+    "rgb": {
+      "r": 0,
+      "g": 104,
+      "b": 94
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S91",
+    "name_zh": "Brunswick Green",
+    "hex": "#183028",
+    "rgb": {
+      "r": 24,
+      "g": 48,
+      "b": 40
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S33",
+    "name_zh": "Maverick",
+    "hex": "#C5B4E3",
+    "rgb": {
+      "r": 197,
+      "g": 180,
+      "b": 227
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S60",
+    "name_zh": "Lavender",
+    "hex": "#A77BCA",
+    "rgb": {
+      "r": 167,
+      "g": 123,
+      "b": 202
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S12",
+    "name_zh": "Pastel Lavender",
+    "hex": "#A05EB5",
+    "rgb": {
+      "r": 160,
+      "g": 94,
+      "b": 181
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S23",
+    "name_zh": "Royal Purple",
+    "hex": "#64359B",
+    "rgb": {
+      "r": 100,
+      "g": 53,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S59",
+    "name_zh": "Butterfly Bush",
+    "hex": "#4A1F87",
+    "rgb": {
+      "r": 74,
+      "g": 31,
+      "b": 135
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S22",
+    "name_zh": "Purple",
+    "hex": "#330072",
+    "rgb": {
+      "r": 51,
+      "g": 0,
+      "b": 114
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S64",
+    "name_zh": "Black Rock",
+    "hex": "#050849",
+    "rgb": {
+      "r": 5,
+      "g": 8,
+      "b": 73
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S44",
+    "name_zh": "Sky Blue",
+    "hex": "#8DC8E8",
+    "rgb": {
+      "r": 141,
+      "g": 200,
+      "b": 232
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S10",
+    "name_zh": "baby Blue",
+    "hex": "#41B6E6",
+    "rgb": {
+      "r": 65,
+      "g": 182,
+      "b": 230
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S53",
+    "name_zh": "Blue Enchantress",
+    "hex": "#69B3E7",
+    "rgb": {
+      "r": 105,
+      "g": 179,
+      "b": 231
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S54",
+    "name_zh": "Light Blue",
+    "hex": "#0090DA",
+    "rgb": {
+      "r": 0,
+      "g": 144,
+      "b": 218
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S24",
+    "name_zh": "True Blue",
+    "hex": "#147BD1",
+    "rgb": {
+      "r": 20,
+      "g": 123,
+      "b": 209
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S11",
+    "name_zh": "Dark Blue",
+    "hex": "#003399",
+    "rgb": {
+      "r": 0,
+      "g": 51,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S30",
+    "name_zh": "Shadow Green",
+    "hex": "#99D6EA",
+    "rgb": {
+      "r": 153,
+      "g": 214,
+      "b": 234
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S31",
+    "name_zh": "Sea Mist",
+    "hex": "#9EE5B0",
+    "rgb": {
+      "r": 158,
+      "g": 229,
+      "b": 176
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S37",
+    "name_zh": "Blue-Green",
+    "hex": "#71D8BF",
+    "rgb": {
+      "r": 113,
+      "g": 216,
+      "b": 191
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S72",
+    "name_zh": "Light Sea Blue",
+    "hex": "#59D5D8",
+    "rgb": {
+      "r": 89,
+      "g": 213,
+      "b": 216
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S45",
+    "name_zh": "Medium Turquoise",
+    "hex": "#00B2A9",
+    "rgb": {
+      "r": 0,
+      "g": 178,
+      "b": 169
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S76",
+    "name_zh": "Sea Blue",
+    "hex": "#00AEC7",
+    "rgb": {
+      "r": 0,
+      "g": 174,
+      "b": 199
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S73",
+    "name_zh": "Steel Blue",
+    "hex": "#48A9C5",
+    "rgb": {
+      "r": 72,
+      "g": 169,
+      "b": 197
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S74",
+    "name_zh": "Azure",
+    "hex": "#00AED6",
+    "rgb": {
+      "r": 0,
+      "g": 174,
+      "b": 214
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S75",
+    "name_zh": "Dark Steel Blue",
+    "hex": "#0085AD",
+    "rgb": {
+      "r": 0,
+      "g": 133,
+      "b": 173
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S84",
+    "name_zh": "Deep Chestnut",
+    "hex": "#AA5761",
+    "rgb": {
+      "r": 170,
+      "g": 87,
+      "b": 97
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S36",
+    "name_zh": "Old Pink",
+    "hex": "#C9809E",
+    "rgb": {
+      "r": 201,
+      "g": 128,
+      "b": 158
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S19",
+    "name_zh": "Bubble Gum",
+    "hex": "#FCBFA9",
+    "rgb": {
+      "r": 252,
+      "g": 191,
+      "b": 169
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S51",
+    "name_zh": "Spring Sun",
+    "hex": "#FCFBCD",
+    "rgb": {
+      "r": 252,
+      "g": 251,
+      "b": 205
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S32",
+    "name_zh": "Beeswax",
+    "hex": "#FFE780",
+    "rgb": {
+      "r": 255,
+      "g": 231,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S68",
+    "name_zh": "Tan",
+    "hex": "#E1C078",
+    "rgb": {
+      "r": 225,
+      "g": 192,
+      "b": 120
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S81",
+    "name_zh": "Deer",
+    "hex": "#CDB277",
+    "rgb": {
+      "r": 205,
+      "g": 178,
+      "b": 119
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S82",
+    "name_zh": "Clay",
+    "hex": "#B58150",
+    "rgb": {
+      "r": 181,
+      "g": 129,
+      "b": 80
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S17",
+    "name_zh": "Light Brown",
+    "hex": "#7B4D35",
+    "rgb": {
+      "r": 123,
+      "g": 77,
+      "b": 53
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S16",
+    "name_zh": "Brown",
+    "hex": "#5C4738",
+    "rgb": {
+      "r": 92,
+      "g": 71,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S85",
+    "name_zh": "Red Wine",
+    "hex": "#42031A",
+    "rgb": {
+      "r": 66,
+      "g": 3,
+      "b": 26
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S15",
+    "name_zh": "Redwood",
+    "hex": "#793E2C",
+    "rgb": {
+      "r": 121,
+      "g": 62,
+      "b": 44
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S57",
+    "name_zh": "Buccaneer",
+    "hex": "#A4493D",
+    "rgb": {
+      "r": 164,
+      "g": 73,
+      "b": 61
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S83",
+    "name_zh": "Sienna",
+    "hex": "#B86125",
+    "rgb": {
+      "r": 184,
+      "g": 97,
+      "b": 37
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S47",
+    "name_zh": "Marigold",
+    "hex": "#B47E00",
+    "rgb": {
+      "r": 180,
+      "g": 126,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S92",
+    "name_zh": "Dandelion",
+    "hex": "#DEB947",
+    "rgb": {
+      "r": 222,
+      "g": 185,
+      "b": 71
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S93",
+    "name_zh": "Pale Skin",
+    "hex": "#DAB698",
+    "rgb": {
+      "r": 218,
+      "g": 182,
+      "b": 152
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S94",
+    "name_zh": "Warm Blush",
+    "hex": "#F4A999",
+    "rgb": {
+      "r": 244,
+      "g": 169,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S95",
+    "name_zh": "Salmon",
+    "hex": "#EE7D67",
+    "rgb": {
+      "r": 238,
+      "g": 125,
+      "b": 103
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S96",
+    "name_zh": "Apricot",
+    "hex": "#F08661",
+    "rgb": {
+      "r": 240,
+      "g": 134,
+      "b": 97
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S97",
+    "name_zh": "Papaya",
+    "hex": "#D4722A",
+    "rgb": {
+      "r": 212,
+      "g": 114,
+      "b": 42
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S98",
+    "name_zh": "Himalaya Blue",
+    "hex": "#64ACDF",
+    "rgb": {
+      "r": 100,
+      "g": 172,
+      "b": 223
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S99",
+    "name_zh": "Waterfall",
+    "hex": "#64C2DC",
+    "rgb": {
+      "r": 100,
+      "g": 194,
+      "b": 220
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S100",
+    "name_zh": "Lagoon",
+    "hex": "#4F9FB3",
+    "rgb": {
+      "r": 79,
+      "g": 159,
+      "b": 179
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S101",
+    "name_zh": "Electric Blue",
+    "hex": "#3196DD",
+    "rgb": {
+      "r": 49,
+      "g": 150,
+      "b": 221
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S102",
+    "name_zh": "Pool Blue",
+    "hex": "#1B6CB6",
+    "rgb": {
+      "r": 27,
+      "g": 108,
+      "b": 182
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S103",
+    "name_zh": "Caribbian Blue",
+    "hex": "#083980",
+    "rgb": {
+      "r": 8,
+      "g": 57,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S104",
+    "name_zh": "Deep Water",
+    "hex": "#0A668B",
+    "rgb": {
+      "r": 10,
+      "g": 102,
+      "b": 139
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S105",
+    "name_zh": "Petrol Blue",
+    "hex": "#085B6E",
+    "rgb": {
+      "r": 8,
+      "g": 91,
+      "b": 110
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S106",
+    "name_zh": "Wegdewood Blue",
+    "hex": "#004E78",
+    "rgb": {
+      "r": 0,
+      "g": 78,
+      "b": 120
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S107",
+    "name_zh": "Pond Blue",
+    "hex": "#005574",
+    "rgb": {
+      "r": 0,
+      "g": 85,
+      "b": 116
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S108",
+    "name_zh": "Seashell Beige",
+    "hex": "#CCBE80",
+    "rgb": {
+      "r": 204,
+      "g": 190,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S109",
+    "name_zh": "Beige",
+    "hex": "#A49350",
+    "rgb": {
+      "r": 164,
+      "g": 147,
+      "b": 80
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S110",
+    "name_zh": "Beach Beige",
+    "hex": "#9E883C",
+    "rgb": {
+      "r": 158,
+      "g": 136,
+      "b": 60
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S111",
+    "name_zh": "Caffe Latte",
+    "hex": "#766C2B",
+    "rgb": {
+      "r": 118,
+      "g": 108,
+      "b": 43
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S112",
+    "name_zh": "Oaktree Brown",
+    "hex": "#795F26",
+    "rgb": {
+      "r": 121,
+      "g": 95,
+      "b": 38
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S113",
+    "name_zh": "Khaki",
+    "hex": "#BAB8A2",
+    "rgb": {
+      "r": 186,
+      "g": 184,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S114",
+    "name_zh": "Light Greengray",
+    "hex": "#728C54",
+    "rgb": {
+      "r": 114,
+      "g": 140,
+      "b": 84
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S115",
+    "name_zh": "Mossy Green",
+    "hex": "#7E7C44",
+    "rgb": {
+      "r": 126,
+      "g": 124,
+      "b": 68
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S116",
+    "name_zh": "Earth Green",
+    "hex": "#64692E",
+    "rgb": {
+      "r": 100,
+      "g": 105,
+      "b": 46
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S117",
+    "name_zh": "Sage Green",
+    "hex": "#4E582C",
+    "rgb": {
+      "r": 78,
+      "g": 88,
+      "b": 44
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S118",
+    "name_zh": "Pinetree Green",
+    "hex": "#4A5E2D",
+    "rgb": {
+      "r": 74,
+      "g": 94,
+      "b": 45
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S119",
+    "name_zh": "Frosty Blue",
+    "hex": "#71C452",
+    "rgb": {
+      "r": 113,
+      "g": 196,
+      "b": 82
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S120",
+    "name_zh": "Polar Mint",
+    "hex": "#66CC99",
+    "rgb": {
+      "r": 102,
+      "g": 204,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S121",
+    "name_zh": "Celadon Green",
+    "hex": "#569A83",
+    "rgb": {
+      "r": 86,
+      "g": 154,
+      "b": 131
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S122",
+    "name_zh": "Eucalyptus",
+    "hex": "#14C25B",
+    "rgb": {
+      "r": 20,
+      "g": 194,
+      "b": 91
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S123",
+    "name_zh": "Clover Field",
+    "hex": "#18A818",
+    "rgb": {
+      "r": 24,
+      "g": 168,
+      "b": 24
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S124",
+    "name_zh": "Pooltable Felt",
+    "hex": "#04552E",
+    "rgb": {
+      "r": 4,
+      "g": 85,
+      "b": 46
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S125",
+    "name_zh": "Snake Green",
+    "hex": "#136B5A",
+    "rgb": {
+      "r": 19,
+      "g": 107,
+      "b": 90
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S126",
+    "name_zh": "Dark Eucalyptus",
+    "hex": "#054641",
+    "rgb": {
+      "r": 5,
+      "g": 70,
+      "b": 65
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S127",
+    "name_zh": "Marsmallow Rose",
+    "hex": "#D9B6D6",
+    "rgb": {
+      "r": 217,
+      "g": 182,
+      "b": 214
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S128",
+    "name_zh": "Light Grape",
+    "hex": "#AD62A4",
+    "rgb": {
+      "r": 173,
+      "g": 98,
+      "b": 164
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S129",
+    "name_zh": "Rosebud Pink",
+    "hex": "#E68CA3",
+    "rgb": {
+      "r": 230,
+      "g": 140,
+      "b": 163
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S130",
+    "name_zh": "Fuschia",
+    "hex": "#DE5479",
+    "rgb": {
+      "r": 222,
+      "g": 84,
+      "b": 121
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S131",
+    "name_zh": "Candy Violet",
+    "hex": "#9E82BA",
+    "rgb": {
+      "r": 158,
+      "g": 130,
+      "b": 186
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S132",
+    "name_zh": "Flamingo",
+    "hex": "#E8416B",
+    "rgb": {
+      "r": 232,
+      "g": 65,
+      "b": 107
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S133",
+    "name_zh": "Pink Plum",
+    "hex": "#B7388F",
+    "rgb": {
+      "r": 183,
+      "g": 56,
+      "b": 143
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S134",
+    "name_zh": "Amethyst",
+    "hex": "#581F7E",
+    "rgb": {
+      "r": 88,
+      "g": 31,
+      "b": 126
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S135",
+    "name_zh": "Moonlight Blue",
+    "hex": "#8CA3D4",
+    "rgb": {
+      "r": 140,
+      "g": 163,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S136",
+    "name_zh": "Summer Rain",
+    "hex": "#9A9ACC",
+    "rgb": {
+      "r": 154,
+      "g": 154,
+      "b": 204
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S137",
+    "name_zh": "Azur Blue",
+    "hex": "#5981C1",
+    "rgb": {
+      "r": 89,
+      "g": 129,
+      "b": 193
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S138",
+    "name_zh": "Cornflower Blue",
+    "hex": "#4166B0",
+    "rgb": {
+      "r": 65,
+      "g": 102,
+      "b": 176
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S139",
+    "name_zh": "Forget Me Not",
+    "hex": "#475FAB",
+    "rgb": {
+      "r": 71,
+      "g": 95,
+      "b": 171
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S140",
+    "name_zh": "Indigo",
+    "hex": "#374593",
+    "rgb": {
+      "r": 55,
+      "g": 69,
+      "b": 147
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S141",
+    "name_zh": "Horizon Blue",
+    "hex": "#3D56A5",
+    "rgb": {
+      "r": 61,
+      "g": 86,
+      "b": 165
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S142",
+    "name_zh": "Cobolt",
+    "hex": "#294299",
+    "rgb": {
+      "r": 41,
+      "g": 66,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S143",
+    "name_zh": "Royal Blue",
+    "hex": "#25268A",
+    "rgb": {
+      "r": 37,
+      "g": 38,
+      "b": 138
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S144",
+    "name_zh": "Marine",
+    "hex": "#1A2F6F",
+    "rgb": {
+      "r": 26,
+      "g": 47,
+      "b": 111
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S145",
+    "name_zh": "Pale Yellow Moss",
+    "hex": "#D3C95D",
+    "rgb": {
+      "r": 211,
+      "g": 201,
+      "b": 93
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S146",
+    "name_zh": "Bloodrose Red",
+    "hex": "#510918",
+    "rgb": {
+      "r": 81,
+      "g": 9,
+      "b": 24
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S147",
+    "name_zh": "Spearmint",
+    "hex": "#64B39E",
+    "rgb": {
+      "r": 100,
+      "g": 179,
+      "b": 158
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S148",
+    "name_zh": "Mocha",
+    "hex": "#634338",
+    "rgb": {
+      "r": 99,
+      "g": 67,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S149",
+    "name_zh": "Creme",
+    "hex": "#EDD39E",
+    "rgb": {
+      "r": 237,
+      "g": 211,
+      "b": 158
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S150",
+    "name_zh": "Iris Violet",
+    "hex": "#6963AB",
+    "rgb": {
+      "r": 105,
+      "g": 99,
+      "b": 171
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S151",
+    "name_zh": "Forrest Green",
+    "hex": "#2B3F1F",
+    "rgb": {
+      "r": 43,
+      "g": 63,
+      "b": 31
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S152",
+    "name_zh": "Lilac",
+    "hex": "#9791C5",
+    "rgb": {
+      "r": 151,
+      "g": 145,
+      "b": 197
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S153",
+    "name_zh": "Pale Lilac",
+    "hex": "#B8BDE0",
+    "rgb": {
+      "r": 184,
+      "g": 189,
+      "b": 224
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S154",
+    "name_zh": "Sahara Sand",
+    "hex": "#F9C898",
+    "rgb": {
+      "r": 249,
+      "g": 200,
+      "b": 152
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S155",
+    "name_zh": "Sunkissed Teint",
+    "hex": "#C39069",
+    "rgb": {
+      "r": 195,
+      "g": 144,
+      "b": 105
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S156",
+    "name_zh": "Steel Grey",
+    "hex": "#44505B",
+    "rgb": {
+      "r": 68,
+      "g": 80,
+      "b": 91
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S157",
+    "name_zh": "Iron Grey",
+    "hex": "#3E4955",
+    "rgb": {
+      "r": 62,
+      "g": 73,
+      "b": 85
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S158",
+    "name_zh": "Pepper",
+    "hex": "#202830",
+    "rgb": {
+      "r": 32,
+      "g": 40,
+      "b": 48
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S159",
+    "name_zh": "Oslo Gray",
+    "hex": "#888B8D",
+    "rgb": {
+      "r": 136,
+      "g": 139,
+      "b": 141
+    }
+  }
+]

@@ -1,0 +1,585 @@
+[
+  {
+    "brand": "Hama",
+    "code": "H01",
+    "name_zh": "",
+    "hex": "#ECEDED",
+    "rgb": {
+      "r": 236,
+      "g": 237,
+      "b": 237
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H02",
+    "name_zh": "",
+    "hex": "#F0E8B9",
+    "rgb": {
+      "r": 240,
+      "g": 232,
+      "b": 185
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H03",
+    "name_zh": "",
+    "hex": "#F0B901",
+    "rgb": {
+      "r": 240,
+      "g": 185,
+      "b": 1
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H04",
+    "name_zh": "",
+    "hex": "#E64F27",
+    "rgb": {
+      "r": 230,
+      "g": 79,
+      "b": 39
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H05",
+    "name_zh": "",
+    "hex": "#B63136",
+    "rgb": {
+      "r": 182,
+      "g": 49,
+      "b": 54
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H06",
+    "name_zh": "",
+    "hex": "#E1889F",
+    "rgb": {
+      "r": 225,
+      "g": 136,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H07",
+    "name_zh": "",
+    "hex": "#694A82",
+    "rgb": {
+      "r": 105,
+      "g": 74,
+      "b": 130
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H08",
+    "name_zh": "",
+    "hex": "#2C4690",
+    "rgb": {
+      "r": 44,
+      "g": 70,
+      "b": 144
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H09",
+    "name_zh": "",
+    "hex": "#305CB0",
+    "rgb": {
+      "r": 48,
+      "g": 92,
+      "b": 176
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H10",
+    "name_zh": "",
+    "hex": "#256847",
+    "rgb": {
+      "r": 37,
+      "g": 104,
+      "b": 71
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H101",
+    "name_zh": "",
+    "hex": "#A9C39B",
+    "rgb": {
+      "r": 169,
+      "g": 195,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H102",
+    "name_zh": "",
+    "hex": "#356B2D",
+    "rgb": {
+      "r": 53,
+      "g": 107,
+      "b": 45
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H103",
+    "name_zh": "",
+    "hex": "#FFE660",
+    "rgb": {
+      "r": 255,
+      "g": 230,
+      "b": 96
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H104",
+    "name_zh": "",
+    "hex": "#BCD122",
+    "rgb": {
+      "r": 188,
+      "g": 209,
+      "b": 34
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H105",
+    "name_zh": "",
+    "hex": "#FFAC78",
+    "rgb": {
+      "r": 255,
+      "g": 172,
+      "b": 120
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H106",
+    "name_zh": "",
+    "hex": "#CCC5ED",
+    "rgb": {
+      "r": 204,
+      "g": 197,
+      "b": 237
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H107",
+    "name_zh": "",
+    "hex": "#6A87C1",
+    "rgb": {
+      "r": 106,
+      "g": 135,
+      "b": 193
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H11",
+    "name_zh": "",
+    "hex": "#49AE89",
+    "rgb": {
+      "r": 73,
+      "g": 174,
+      "b": 137
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H12",
+    "name_zh": "",
+    "hex": "#534137",
+    "rgb": {
+      "r": 83,
+      "g": 65,
+      "b": 55
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H17",
+    "name_zh": "",
+    "hex": "#83888A",
+    "rgb": {
+      "r": 131,
+      "g": 136,
+      "b": 138
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H18",
+    "name_zh": "",
+    "hex": "#2E2F31",
+    "rgb": {
+      "r": 46,
+      "g": 47,
+      "b": 49
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H20",
+    "name_zh": "",
+    "hex": "#7F332A",
+    "rgb": {
+      "r": 127,
+      "g": 51,
+      "b": 42
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H21",
+    "name_zh": "",
+    "hex": "#A5693F",
+    "rgb": {
+      "r": 165,
+      "g": 105,
+      "b": 63
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H22",
+    "name_zh": "",
+    "hex": "#A52D36",
+    "rgb": {
+      "r": 165,
+      "g": 45,
+      "b": 54
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H26",
+    "name_zh": "",
+    "hex": "#DE9B90",
+    "rgb": {
+      "r": 222,
+      "g": 155,
+      "b": 144
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H27",
+    "name_zh": "",
+    "hex": "#DEB48B",
+    "rgb": {
+      "r": 222,
+      "g": 180,
+      "b": 139
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H28",
+    "name_zh": "",
+    "hex": "#363F38",
+    "rgb": {
+      "r": 54,
+      "g": 63,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H29",
+    "name_zh": "",
+    "hex": "#B9395E",
+    "rgb": {
+      "r": 185,
+      "g": 57,
+      "b": 94
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H30",
+    "name_zh": "",
+    "hex": "#592F38",
+    "rgb": {
+      "r": 89,
+      "g": 47,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H31",
+    "name_zh": "",
+    "hex": "#6797AE",
+    "rgb": {
+      "r": 103,
+      "g": 151,
+      "b": 174
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H33",
+    "name_zh": "",
+    "hex": "#FF3956",
+    "rgb": {
+      "r": 255,
+      "g": 57,
+      "b": 86
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H43",
+    "name_zh": "",
+    "hex": "#F0EA37",
+    "rgb": {
+      "r": 240,
+      "g": 234,
+      "b": 55
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H44",
+    "name_zh": "",
+    "hex": "#EE6972",
+    "rgb": {
+      "r": 238,
+      "g": 105,
+      "b": 114
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H45",
+    "name_zh": "",
+    "hex": "#886DB9",
+    "rgb": {
+      "r": 136,
+      "g": 109,
+      "b": 185
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H46",
+    "name_zh": "",
+    "hex": "#629ED7",
+    "rgb": {
+      "r": 98,
+      "g": 158,
+      "b": 215
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H47",
+    "name_zh": "",
+    "hex": "#83CB70",
+    "rgb": {
+      "r": 131,
+      "g": 203,
+      "b": 112
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H48",
+    "name_zh": "",
+    "hex": "#CF70B7",
+    "rgb": {
+      "r": 207,
+      "g": 112,
+      "b": 183
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H49",
+    "name_zh": "",
+    "hex": "#4998BC",
+    "rgb": {
+      "r": 73,
+      "g": 152,
+      "b": 188
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H60",
+    "name_zh": "",
+    "hex": "#F49422",
+    "rgb": {
+      "r": 244,
+      "g": 148,
+      "b": 34
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H70",
+    "name_zh": "",
+    "hex": "#B6B6D4",
+    "rgb": {
+      "r": 182,
+      "g": 182,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H71",
+    "name_zh": "",
+    "hex": "#464541",
+    "rgb": {
+      "r": 70,
+      "g": 69,
+      "b": 65
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H75",
+    "name_zh": "",
+    "hex": "#BF7B4D",
+    "rgb": {
+      "r": 191,
+      "g": 123,
+      "b": 77
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H76",
+    "name_zh": "",
+    "hex": "#663317",
+    "rgb": {
+      "r": 102,
+      "g": 51,
+      "b": 23
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H77",
+    "name_zh": "",
+    "hex": "#EDE7DF",
+    "rgb": {
+      "r": 237,
+      "g": 231,
+      "b": 223
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H78",
+    "name_zh": "",
+    "hex": "#FFC99A",
+    "rgb": {
+      "r": 255,
+      "g": 201,
+      "b": 154
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H79",
+    "name_zh": "",
+    "hex": "#F08643",
+    "rgb": {
+      "r": 240,
+      "g": 134,
+      "b": 67
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H82",
+    "name_zh": "",
+    "hex": "#962F5C",
+    "rgb": {
+      "r": 150,
+      "g": 47,
+      "b": 92
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H83",
+    "name_zh": "",
+    "hex": "#0178A4",
+    "rgb": {
+      "r": 1,
+      "g": 120,
+      "b": 164
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H84",
+    "name_zh": "",
+    "hex": "#8B924C",
+    "rgb": {
+      "r": 139,
+      "g": 146,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H95",
+    "name_zh": "",
+    "hex": "#F8CCE0",
+    "rgb": {
+      "r": 248,
+      "g": 204,
+      "b": 224
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H96",
+    "name_zh": "",
+    "hex": "#D4B1E3",
+    "rgb": {
+      "r": 212,
+      "g": 177,
+      "b": 227
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H97",
+    "name_zh": "",
+    "hex": "#A2D3FE",
+    "rgb": {
+      "r": 162,
+      "g": 211,
+      "b": 254
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H98",
+    "name_zh": "",
+    "hex": "#9ADBB1",
+    "rgb": {
+      "r": 154,
+      "g": 219,
+      "b": 177
+    }
+  }
+]

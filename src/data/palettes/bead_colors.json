@@ -1,0 +1,6162 @@
+[
+  {
+    "brand": "Perler",
+    "code": "P01",
+    "name_zh": "白色",
+    "hex": "#F1F1F1",
+    "rgb": {
+      "r": 241,
+      "g": 241,
+      "b": 241
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P81",
+    "name_zh": "浅灰色",
+    "hex": "#EEE3CF",
+    "rgb": {
+      "r": 238,
+      "g": 227,
+      "b": 207
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P17",
+    "name_zh": "灰色",
+    "hex": "#8A8D91",
+    "rgb": {
+      "r": 138,
+      "g": 141,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P105",
+    "name_zh": "银色 / 珍珠银",
+    "hex": "#777B81",
+    "rgb": {
+      "r": 119,
+      "g": 123,
+      "b": 129
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P92",
+    "name_zh": "深灰色",
+    "hex": "#4D5156",
+    "rgb": {
+      "r": 77,
+      "g": 81,
+      "b": 86
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P18",
+    "name_zh": "黑色",
+    "hex": "#2E2F32",
+    "rgb": {
+      "r": 46,
+      "g": 47,
+      "b": 50
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P100",
+    "name_zh": "珍珠珊瑚色",
+    "hex": "#F97E79",
+    "rgb": {
+      "r": 249,
+      "g": 126,
+      "b": 121
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P104",
+    "name_zh": "珍珠浅粉色",
+    "hex": "#D7A8A2",
+    "rgb": {
+      "r": 215,
+      "g": 168,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P20",
+    "name_zh": "锈色",
+    "hex": "#8C372C",
+    "rgb": {
+      "r": 140,
+      "g": 55,
+      "b": 44
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P33",
+    "name_zh": "桃色",
+    "hex": "#EEBAB2",
+    "rgb": {
+      "r": 238,
+      "g": 186,
+      "b": 178
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P12",
+    "name_zh": "棕色",
+    "hex": "#513931",
+    "rgb": {
+      "r": 81,
+      "g": 57,
+      "b": 49
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P04",
+    "name_zh": "橙色",
+    "hex": "#ED6120",
+    "rgb": {
+      "r": 237,
+      "g": 97,
+      "b": 32
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P35",
+    "name_zh": "棕褐色",
+    "hex": "#BC9371",
+    "rgb": {
+      "r": 188,
+      "g": 147,
+      "b": 113
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P98",
+    "name_zh": "沙色",
+    "hex": "#E4B690",
+    "rgb": {
+      "r": 228,
+      "g": 182,
+      "b": 144
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P48",
+    "name_zh": "霓虹橙",
+    "hex": "#FF7700",
+    "rgb": {
+      "r": 255,
+      "g": 119,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P85",
+    "name_zh": "金色",
+    "hex": "#BB7634",
+    "rgb": {
+      "r": 187,
+      "g": 118,
+      "b": 52
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P90",
+    "name_zh": "奶油糖色",
+    "hex": "#D48437",
+    "rgb": {
+      "r": 212,
+      "g": 132,
+      "b": 55
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P21",
+    "name_zh": "浅棕色",
+    "hex": "#815D34",
+    "rgb": {
+      "r": 129,
+      "g": 93,
+      "b": 52
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P57",
+    "name_zh": "切达色",
+    "hex": "#F1AA0C",
+    "rgb": {
+      "r": 241,
+      "g": 170,
+      "b": 12
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P03",
+    "name_zh": "黄色",
+    "hex": "#ECD800",
+    "rgb": {
+      "r": 236,
+      "g": 216,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P103",
+    "name_zh": "珍珠黄",
+    "hex": "#CAC033",
+    "rgb": {
+      "r": 202,
+      "g": 192,
+      "b": 51
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P02",
+    "name_zh": "奶油色 / 米色",
+    "hex": "#E0DEA9",
+    "rgb": {
+      "r": 224,
+      "g": 222,
+      "b": 169
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P56",
+    "name_zh": "淡黄色",
+    "hex": "#FEF875",
+    "rgb": {
+      "r": 254,
+      "g": 248,
+      "b": 117
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P47",
+    "name_zh": "霓虹黄",
+    "hex": "#DCE002",
+    "rgb": {
+      "r": 220,
+      "g": 224,
+      "b": 2
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P97",
+    "name_zh": "仙人掌果色",
+    "hex": "#BDDA01",
+    "rgb": {
+      "r": 189,
+      "g": 218,
+      "b": 1
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P75",
+    "name_zh": "发光绿",
+    "hex": "#BEC696",
+    "rgb": {
+      "r": 190,
+      "g": 198,
+      "b": 150
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P61",
+    "name_zh": "猕猴桃绿",
+    "hex": "#6CBE13",
+    "rgb": {
+      "r": 108,
+      "g": 190,
+      "b": 19
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P80",
+    "name_zh": "亮绿色",
+    "hex": "#4FAD42",
+    "rgb": {
+      "r": 79,
+      "g": 173,
+      "b": 66
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P53",
+    "name_zh": "淡绿色",
+    "hex": "#76C882",
+    "rgb": {
+      "r": 118,
+      "g": 200,
+      "b": 130
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P102",
+    "name_zh": "珍珠绿",
+    "hex": "#84B791",
+    "rgb": {
+      "r": 132,
+      "g": 183,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P10",
+    "name_zh": "深绿色",
+    "hex": "#1C753E",
+    "rgb": {
+      "r": 28,
+      "g": 117,
+      "b": 62
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P49",
+    "name_zh": "霓虹绿",
+    "hex": "#019E43",
+    "rgb": {
+      "r": 1,
+      "g": 158,
+      "b": 67
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P179",
+    "name_zh": "常青绿",
+    "hex": "#114938",
+    "rgb": {
+      "r": 17,
+      "g": 73,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P11",
+    "name_zh": "浅绿色",
+    "hex": "#56BA9F",
+    "rgb": {
+      "r": 86,
+      "g": 186,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P101",
+    "name_zh": "珍珠浅蓝色",
+    "hex": "#7AAEA2",
+    "rgb": {
+      "r": 122,
+      "g": 174,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P91",
+    "name_zh": "鹦鹉绿",
+    "hex": "#067C81",
+    "rgb": {
+      "r": 6,
+      "g": 124,
+      "b": 129
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P58",
+    "name_zh": "牙膏色",
+    "hex": "#93C8D4",
+    "rgb": {
+      "r": 147,
+      "g": 200,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P52",
+    "name_zh": "淡蓝色",
+    "hex": "#5390D1",
+    "rgb": {
+      "r": 83,
+      "g": 144,
+      "b": 209
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P09",
+    "name_zh": "浅蓝色",
+    "hex": "#3370C0",
+    "rgb": {
+      "r": 51,
+      "g": 112,
+      "b": 192
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P70",
+    "name_zh": "长春花蓝",
+    "hex": "#647CBE",
+    "rgb": {
+      "r": 100,
+      "g": 124,
+      "b": 190
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P93",
+    "name_zh": "蓝莓奶油色",
+    "hex": "#8297D9",
+    "rgb": {
+      "r": 130,
+      "g": 151,
+      "b": 217
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P08",
+    "name_zh": "深蓝色",
+    "hex": "#2B3F87",
+    "rgb": {
+      "r": 43,
+      "g": 63,
+      "b": 135
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P54",
+    "name_zh": "淡薰衣草色",
+    "hex": "#8A72C1",
+    "rgb": {
+      "r": 138,
+      "g": 114,
+      "b": 193
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P07",
+    "name_zh": "紫色",
+    "hex": "#604089",
+    "rgb": {
+      "r": 96,
+      "g": 64,
+      "b": 137
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P60",
+    "name_zh": "梅子色",
+    "hex": "#A24B9C",
+    "rgb": {
+      "r": 162,
+      "g": 75,
+      "b": 156
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P79",
+    "name_zh": "浅粉色",
+    "hex": "#F6B3DD",
+    "rgb": {
+      "r": 246,
+      "g": 179,
+      "b": 221
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P83",
+    "name_zh": "粉色",
+    "hex": "#E44892",
+    "rgb": {
+      "r": 228,
+      "g": 72,
+      "b": 146
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P06",
+    "name_zh": "泡泡糖色",
+    "hex": "#DD669B",
+    "rgb": {
+      "r": 221,
+      "g": 102,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P50",
+    "name_zh": "霓虹粉",
+    "hex": "#FF3991",
+    "rgb": {
+      "r": 255,
+      "g": 57,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P88",
+    "name_zh": "覆盆子色",
+    "hex": "#A53061",
+    "rgb": {
+      "r": 165,
+      "g": 48,
+      "b": 97
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P38",
+    "name_zh": "洋红色",
+    "hex": "#F22A7B",
+    "rgb": {
+      "r": 242,
+      "g": 42,
+      "b": 123
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P96",
+    "name_zh": "蔓越莓色",
+    "hex": "#801922",
+    "rgb": {
+      "r": 128,
+      "g": 25,
+      "b": 34
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P05",
+    "name_zh": "红色",
+    "hex": "#F01820",
+    "rgb": {
+      "r": 240,
+      "g": 24,
+      "b": 32
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P59",
+    "name_zh": "热珊瑚色",
+    "hex": "#FF3851",
+    "rgb": {
+      "r": 255,
+      "g": 56,
+      "b": 81
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P63",
+    "name_zh": "腮红色",
+    "hex": "#FF8285",
+    "rgb": {
+      "r": 255,
+      "g": 130,
+      "b": 133
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P62",
+    "name_zh": "青绿色/青色",
+    "hex": "#2B89C6",
+    "rgb": {
+      "r": 43,
+      "g": 137,
+      "b": 198
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P82",
+    "name_zh": "浅薰衣草色/薰衣草色",
+    "hex": "#AD98D4",
+    "rgb": {
+      "r": 173,
+      "g": 152,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H01",
+    "name_zh": "",
+    "hex": "#ECEDED",
+    "rgb": {
+      "r": 236,
+      "g": 237,
+      "b": 237
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H02",
+    "name_zh": "",
+    "hex": "#F0E8B9",
+    "rgb": {
+      "r": 240,
+      "g": 232,
+      "b": 185
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H03",
+    "name_zh": "",
+    "hex": "#F0B901",
+    "rgb": {
+      "r": 240,
+      "g": 185,
+      "b": 1
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H04",
+    "name_zh": "",
+    "hex": "#E64F27",
+    "rgb": {
+      "r": 230,
+      "g": 79,
+      "b": 39
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H05",
+    "name_zh": "",
+    "hex": "#B63136",
+    "rgb": {
+      "r": 182,
+      "g": 49,
+      "b": 54
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H06",
+    "name_zh": "",
+    "hex": "#E1889F",
+    "rgb": {
+      "r": 225,
+      "g": 136,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H07",
+    "name_zh": "",
+    "hex": "#694A82",
+    "rgb": {
+      "r": 105,
+      "g": 74,
+      "b": 130
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H08",
+    "name_zh": "",
+    "hex": "#2C4690",
+    "rgb": {
+      "r": 44,
+      "g": 70,
+      "b": 144
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H09",
+    "name_zh": "",
+    "hex": "#305CB0",
+    "rgb": {
+      "r": 48,
+      "g": 92,
+      "b": 176
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H10",
+    "name_zh": "",
+    "hex": "#256847",
+    "rgb": {
+      "r": 37,
+      "g": 104,
+      "b": 71
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H101",
+    "name_zh": "",
+    "hex": "#A9C39B",
+    "rgb": {
+      "r": 169,
+      "g": 195,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H102",
+    "name_zh": "",
+    "hex": "#356B2D",
+    "rgb": {
+      "r": 53,
+      "g": 107,
+      "b": 45
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H103",
+    "name_zh": "",
+    "hex": "#FFE660",
+    "rgb": {
+      "r": 255,
+      "g": 230,
+      "b": 96
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H104",
+    "name_zh": "",
+    "hex": "#BCD122",
+    "rgb": {
+      "r": 188,
+      "g": 209,
+      "b": 34
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H105",
+    "name_zh": "",
+    "hex": "#FFAC78",
+    "rgb": {
+      "r": 255,
+      "g": 172,
+      "b": 120
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H106",
+    "name_zh": "",
+    "hex": "#CCC5ED",
+    "rgb": {
+      "r": 204,
+      "g": 197,
+      "b": 237
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H107",
+    "name_zh": "",
+    "hex": "#6A87C1",
+    "rgb": {
+      "r": 106,
+      "g": 135,
+      "b": 193
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H11",
+    "name_zh": "",
+    "hex": "#49AE89",
+    "rgb": {
+      "r": 73,
+      "g": 174,
+      "b": 137
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H12",
+    "name_zh": "",
+    "hex": "#534137",
+    "rgb": {
+      "r": 83,
+      "g": 65,
+      "b": 55
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H17",
+    "name_zh": "",
+    "hex": "#83888A",
+    "rgb": {
+      "r": 131,
+      "g": 136,
+      "b": 138
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H18",
+    "name_zh": "",
+    "hex": "#2E2F31",
+    "rgb": {
+      "r": 46,
+      "g": 47,
+      "b": 49
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H20",
+    "name_zh": "",
+    "hex": "#7F332A",
+    "rgb": {
+      "r": 127,
+      "g": 51,
+      "b": 42
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H21",
+    "name_zh": "",
+    "hex": "#A5693F",
+    "rgb": {
+      "r": 165,
+      "g": 105,
+      "b": 63
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H22",
+    "name_zh": "",
+    "hex": "#A52D36",
+    "rgb": {
+      "r": 165,
+      "g": 45,
+      "b": 54
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H26",
+    "name_zh": "",
+    "hex": "#DE9B90",
+    "rgb": {
+      "r": 222,
+      "g": 155,
+      "b": 144
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H27",
+    "name_zh": "",
+    "hex": "#DEB48B",
+    "rgb": {
+      "r": 222,
+      "g": 180,
+      "b": 139
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H28",
+    "name_zh": "",
+    "hex": "#363F38",
+    "rgb": {
+      "r": 54,
+      "g": 63,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H29",
+    "name_zh": "",
+    "hex": "#B9395E",
+    "rgb": {
+      "r": 185,
+      "g": 57,
+      "b": 94
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H30",
+    "name_zh": "",
+    "hex": "#592F38",
+    "rgb": {
+      "r": 89,
+      "g": 47,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H31",
+    "name_zh": "",
+    "hex": "#6797AE",
+    "rgb": {
+      "r": 103,
+      "g": 151,
+      "b": 174
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H33",
+    "name_zh": "",
+    "hex": "#FF3956",
+    "rgb": {
+      "r": 255,
+      "g": 57,
+      "b": 86
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H43",
+    "name_zh": "",
+    "hex": "#F0EA37",
+    "rgb": {
+      "r": 240,
+      "g": 234,
+      "b": 55
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H44",
+    "name_zh": "",
+    "hex": "#EE6972",
+    "rgb": {
+      "r": 238,
+      "g": 105,
+      "b": 114
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H45",
+    "name_zh": "",
+    "hex": "#886DB9",
+    "rgb": {
+      "r": 136,
+      "g": 109,
+      "b": 185
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H46",
+    "name_zh": "",
+    "hex": "#629ED7",
+    "rgb": {
+      "r": 98,
+      "g": 158,
+      "b": 215
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H47",
+    "name_zh": "",
+    "hex": "#83CB70",
+    "rgb": {
+      "r": 131,
+      "g": 203,
+      "b": 112
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H48",
+    "name_zh": "",
+    "hex": "#CF70B7",
+    "rgb": {
+      "r": 207,
+      "g": 112,
+      "b": 183
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H49",
+    "name_zh": "",
+    "hex": "#4998BC",
+    "rgb": {
+      "r": 73,
+      "g": 152,
+      "b": 188
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H60",
+    "name_zh": "",
+    "hex": "#F49422",
+    "rgb": {
+      "r": 244,
+      "g": 148,
+      "b": 34
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H70",
+    "name_zh": "",
+    "hex": "#B6B6D4",
+    "rgb": {
+      "r": 182,
+      "g": 182,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H71",
+    "name_zh": "",
+    "hex": "#464541",
+    "rgb": {
+      "r": 70,
+      "g": 69,
+      "b": 65
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H75",
+    "name_zh": "",
+    "hex": "#BF7B4D",
+    "rgb": {
+      "r": 191,
+      "g": 123,
+      "b": 77
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H76",
+    "name_zh": "",
+    "hex": "#663317",
+    "rgb": {
+      "r": 102,
+      "g": 51,
+      "b": 23
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H77",
+    "name_zh": "",
+    "hex": "#EDE7DF",
+    "rgb": {
+      "r": 237,
+      "g": 231,
+      "b": 223
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H78",
+    "name_zh": "",
+    "hex": "#FFC99A",
+    "rgb": {
+      "r": 255,
+      "g": 201,
+      "b": 154
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H79",
+    "name_zh": "",
+    "hex": "#F08643",
+    "rgb": {
+      "r": 240,
+      "g": 134,
+      "b": 67
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H82",
+    "name_zh": "",
+    "hex": "#962F5C",
+    "rgb": {
+      "r": 150,
+      "g": 47,
+      "b": 92
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H83",
+    "name_zh": "",
+    "hex": "#0178A4",
+    "rgb": {
+      "r": 1,
+      "g": 120,
+      "b": 164
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H84",
+    "name_zh": "",
+    "hex": "#8B924C",
+    "rgb": {
+      "r": 139,
+      "g": 146,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H95",
+    "name_zh": "",
+    "hex": "#F8CCE0",
+    "rgb": {
+      "r": 248,
+      "g": 204,
+      "b": 224
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H96",
+    "name_zh": "",
+    "hex": "#D4B1E3",
+    "rgb": {
+      "r": 212,
+      "g": 177,
+      "b": 227
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H97",
+    "name_zh": "",
+    "hex": "#A2D3FE",
+    "rgb": {
+      "r": 162,
+      "g": 211,
+      "b": 254
+    }
+  },
+  {
+    "brand": "Hama",
+    "code": "H98",
+    "name_zh": "",
+    "hex": "#9ADBB1",
+    "rgb": {
+      "r": 154,
+      "g": 219,
+      "b": 177
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A1",
+    "name_zh": "",
+    "hex": "#FAF4C8",
+    "rgb": {
+      "r": 250,
+      "g": 244,
+      "b": 200
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A2",
+    "name_zh": "",
+    "hex": "#FFFFD5",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 213
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A3",
+    "name_zh": "",
+    "hex": "#FEFF8B",
+    "rgb": {
+      "r": 254,
+      "g": 255,
+      "b": 139
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A4",
+    "name_zh": "",
+    "hex": "#FBED56",
+    "rgb": {
+      "r": 251,
+      "g": 237,
+      "b": 86
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A5",
+    "name_zh": "",
+    "hex": "#F4D738",
+    "rgb": {
+      "r": 244,
+      "g": 215,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A6",
+    "name_zh": "",
+    "hex": "#FEAC4C",
+    "rgb": {
+      "r": 254,
+      "g": 172,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A7",
+    "name_zh": "",
+    "hex": "#FE8B4C",
+    "rgb": {
+      "r": 254,
+      "g": 139,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A8",
+    "name_zh": "",
+    "hex": "#FFDA45",
+    "rgb": {
+      "r": 255,
+      "g": 218,
+      "b": 69
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A9",
+    "name_zh": "",
+    "hex": "#FF995B",
+    "rgb": {
+      "r": 255,
+      "g": 153,
+      "b": 91
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A10",
+    "name_zh": "",
+    "hex": "#F77C31",
+    "rgb": {
+      "r": 247,
+      "g": 124,
+      "b": 49
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A11",
+    "name_zh": "",
+    "hex": "#FFDD99",
+    "rgb": {
+      "r": 255,
+      "g": 221,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A12",
+    "name_zh": "",
+    "hex": "#FE9F72",
+    "rgb": {
+      "r": 254,
+      "g": 159,
+      "b": 114
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A13",
+    "name_zh": "",
+    "hex": "#FFC365",
+    "rgb": {
+      "r": 255,
+      "g": 195,
+      "b": 101
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A14",
+    "name_zh": "",
+    "hex": "#FD543D",
+    "rgb": {
+      "r": 253,
+      "g": 84,
+      "b": 61
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A15",
+    "name_zh": "",
+    "hex": "#FFF365",
+    "rgb": {
+      "r": 255,
+      "g": 243,
+      "b": 101
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A16",
+    "name_zh": "",
+    "hex": "#FFFF9F",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A17",
+    "name_zh": "",
+    "hex": "#FFE36E",
+    "rgb": {
+      "r": 255,
+      "g": 227,
+      "b": 110
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A18",
+    "name_zh": "",
+    "hex": "#FEBE7D",
+    "rgb": {
+      "r": 254,
+      "g": 190,
+      "b": 125
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A19",
+    "name_zh": "",
+    "hex": "#FD7C72",
+    "rgb": {
+      "r": 253,
+      "g": 124,
+      "b": 114
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A20",
+    "name_zh": "",
+    "hex": "#FFD568",
+    "rgb": {
+      "r": 255,
+      "g": 213,
+      "b": 104
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A21",
+    "name_zh": "",
+    "hex": "#FFE395",
+    "rgb": {
+      "r": 255,
+      "g": 227,
+      "b": 149
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A22",
+    "name_zh": "",
+    "hex": "#F4F57D",
+    "rgb": {
+      "r": 244,
+      "g": 245,
+      "b": 125
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A23",
+    "name_zh": "",
+    "hex": "#E6C9B7",
+    "rgb": {
+      "r": 230,
+      "g": 201,
+      "b": 183
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A24",
+    "name_zh": "",
+    "hex": "#F7F8A2",
+    "rgb": {
+      "r": 247,
+      "g": 248,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A25",
+    "name_zh": "",
+    "hex": "#FFD67D",
+    "rgb": {
+      "r": 255,
+      "g": 214,
+      "b": 125
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "A26",
+    "name_zh": "",
+    "hex": "#FFC830",
+    "rgb": {
+      "r": 255,
+      "g": 200,
+      "b": 48
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B1",
+    "name_zh": "",
+    "hex": "#E6EE31",
+    "rgb": {
+      "r": 230,
+      "g": 238,
+      "b": 49
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B2",
+    "name_zh": "",
+    "hex": "#63F347",
+    "rgb": {
+      "r": 99,
+      "g": 243,
+      "b": 71
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B3",
+    "name_zh": "",
+    "hex": "#9EF780",
+    "rgb": {
+      "r": 158,
+      "g": 247,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B4",
+    "name_zh": "",
+    "hex": "#5DE035",
+    "rgb": {
+      "r": 93,
+      "g": 224,
+      "b": 53
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B5",
+    "name_zh": "",
+    "hex": "#35E352",
+    "rgb": {
+      "r": 53,
+      "g": 227,
+      "b": 82
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B6",
+    "name_zh": "",
+    "hex": "#65E2A6",
+    "rgb": {
+      "r": 101,
+      "g": 226,
+      "b": 166
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B7",
+    "name_zh": "",
+    "hex": "#3DAF80",
+    "rgb": {
+      "r": 61,
+      "g": 175,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B8",
+    "name_zh": "",
+    "hex": "#1C9C4F",
+    "rgb": {
+      "r": 28,
+      "g": 156,
+      "b": 79
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B9",
+    "name_zh": "",
+    "hex": "#27523A",
+    "rgb": {
+      "r": 39,
+      "g": 82,
+      "b": 58
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B10",
+    "name_zh": "",
+    "hex": "#95D3C2",
+    "rgb": {
+      "r": 149,
+      "g": 211,
+      "b": 194
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B11",
+    "name_zh": "",
+    "hex": "#5D722A",
+    "rgb": {
+      "r": 93,
+      "g": 114,
+      "b": 42
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B12",
+    "name_zh": "",
+    "hex": "#166F41",
+    "rgb": {
+      "r": 22,
+      "g": 111,
+      "b": 65
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B13",
+    "name_zh": "",
+    "hex": "#CAEB7B",
+    "rgb": {
+      "r": 202,
+      "g": 235,
+      "b": 123
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B14",
+    "name_zh": "",
+    "hex": "#ADE946",
+    "rgb": {
+      "r": 173,
+      "g": 233,
+      "b": 70
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B15",
+    "name_zh": "",
+    "hex": "#2E5132",
+    "rgb": {
+      "r": 46,
+      "g": 81,
+      "b": 50
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B16",
+    "name_zh": "",
+    "hex": "#C5ED9C",
+    "rgb": {
+      "r": 197,
+      "g": 237,
+      "b": 156
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B17",
+    "name_zh": "",
+    "hex": "#9BB13A",
+    "rgb": {
+      "r": 155,
+      "g": 177,
+      "b": 58
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B18",
+    "name_zh": "",
+    "hex": "#E6EE49",
+    "rgb": {
+      "r": 230,
+      "g": 238,
+      "b": 73
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B19",
+    "name_zh": "",
+    "hex": "#24B88C",
+    "rgb": {
+      "r": 36,
+      "g": 184,
+      "b": 140
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B20",
+    "name_zh": "",
+    "hex": "#C2F0CC",
+    "rgb": {
+      "r": 194,
+      "g": 240,
+      "b": 204
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B21",
+    "name_zh": "",
+    "hex": "#156A6B",
+    "rgb": {
+      "r": 21,
+      "g": 106,
+      "b": 107
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B22",
+    "name_zh": "",
+    "hex": "#0B3C43",
+    "rgb": {
+      "r": 11,
+      "g": 60,
+      "b": 67
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B23",
+    "name_zh": "",
+    "hex": "#303A21",
+    "rgb": {
+      "r": 48,
+      "g": 58,
+      "b": 33
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B24",
+    "name_zh": "",
+    "hex": "#EEFCA5",
+    "rgb": {
+      "r": 238,
+      "g": 252,
+      "b": 165
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B25",
+    "name_zh": "",
+    "hex": "#4E846D",
+    "rgb": {
+      "r": 78,
+      "g": 132,
+      "b": 109
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B26",
+    "name_zh": "",
+    "hex": "#8D7A35",
+    "rgb": {
+      "r": 141,
+      "g": 122,
+      "b": 53
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B27",
+    "name_zh": "",
+    "hex": "#CCE1AF",
+    "rgb": {
+      "r": 204,
+      "g": 225,
+      "b": 175
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B28",
+    "name_zh": "",
+    "hex": "#9EE5B9",
+    "rgb": {
+      "r": 158,
+      "g": 229,
+      "b": 185
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B29",
+    "name_zh": "",
+    "hex": "#C5E254",
+    "rgb": {
+      "r": 197,
+      "g": 226,
+      "b": 84
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B30",
+    "name_zh": "",
+    "hex": "#E2FCB1",
+    "rgb": {
+      "r": 226,
+      "g": 252,
+      "b": 177
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B31",
+    "name_zh": "",
+    "hex": "#B0E792",
+    "rgb": {
+      "r": 176,
+      "g": 231,
+      "b": 146
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "B32",
+    "name_zh": "",
+    "hex": "#9CAB5A",
+    "rgb": {
+      "r": 156,
+      "g": 171,
+      "b": 90
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C1",
+    "name_zh": "",
+    "hex": "#E8FFE7",
+    "rgb": {
+      "r": 232,
+      "g": 255,
+      "b": 231
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C2",
+    "name_zh": "",
+    "hex": "#A9F9FC",
+    "rgb": {
+      "r": 169,
+      "g": 249,
+      "b": 252
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C3",
+    "name_zh": "",
+    "hex": "#A0E2FB",
+    "rgb": {
+      "r": 160,
+      "g": 226,
+      "b": 251
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C4",
+    "name_zh": "",
+    "hex": "#41CCFF",
+    "rgb": {
+      "r": 65,
+      "g": 204,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C5",
+    "name_zh": "",
+    "hex": "#01ACEB",
+    "rgb": {
+      "r": 1,
+      "g": 172,
+      "b": 235
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C6",
+    "name_zh": "",
+    "hex": "#50AAF0",
+    "rgb": {
+      "r": 80,
+      "g": 170,
+      "b": 240
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C7",
+    "name_zh": "",
+    "hex": "#3677D2",
+    "rgb": {
+      "r": 54,
+      "g": 119,
+      "b": 210
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C8",
+    "name_zh": "",
+    "hex": "#0F54C0",
+    "rgb": {
+      "r": 15,
+      "g": 84,
+      "b": 192
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C9",
+    "name_zh": "",
+    "hex": "#324BCA",
+    "rgb": {
+      "r": 50,
+      "g": 75,
+      "b": 202
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C10",
+    "name_zh": "",
+    "hex": "#3EBCE2",
+    "rgb": {
+      "r": 62,
+      "g": 188,
+      "b": 226
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C11",
+    "name_zh": "",
+    "hex": "#28DDDE",
+    "rgb": {
+      "r": 40,
+      "g": 221,
+      "b": 222
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C12",
+    "name_zh": "",
+    "hex": "#1C334D",
+    "rgb": {
+      "r": 28,
+      "g": 51,
+      "b": 77
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C13",
+    "name_zh": "",
+    "hex": "#CDE8FF",
+    "rgb": {
+      "r": 205,
+      "g": 232,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C14",
+    "name_zh": "",
+    "hex": "#D5FDFF",
+    "rgb": {
+      "r": 213,
+      "g": 253,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C15",
+    "name_zh": "",
+    "hex": "#22C4C6",
+    "rgb": {
+      "r": 34,
+      "g": 196,
+      "b": 198
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C16",
+    "name_zh": "",
+    "hex": "#1557A8",
+    "rgb": {
+      "r": 21,
+      "g": 87,
+      "b": 168
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C17",
+    "name_zh": "",
+    "hex": "#04D1F6",
+    "rgb": {
+      "r": 4,
+      "g": 209,
+      "b": 246
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C18",
+    "name_zh": "",
+    "hex": "#1D3344",
+    "rgb": {
+      "r": 29,
+      "g": 51,
+      "b": 68
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C19",
+    "name_zh": "",
+    "hex": "#1887A2",
+    "rgb": {
+      "r": 24,
+      "g": 135,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C20",
+    "name_zh": "",
+    "hex": "#176DAF",
+    "rgb": {
+      "r": 23,
+      "g": 109,
+      "b": 175
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C21",
+    "name_zh": "",
+    "hex": "#BEDDFF",
+    "rgb": {
+      "r": 190,
+      "g": 221,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C22",
+    "name_zh": "",
+    "hex": "#67B4BE",
+    "rgb": {
+      "r": 103,
+      "g": 180,
+      "b": 190
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C23",
+    "name_zh": "",
+    "hex": "#C8E2FF",
+    "rgb": {
+      "r": 200,
+      "g": 226,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C24",
+    "name_zh": "",
+    "hex": "#7CC4FF",
+    "rgb": {
+      "r": 124,
+      "g": 196,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C25",
+    "name_zh": "",
+    "hex": "#A9E5E5",
+    "rgb": {
+      "r": 169,
+      "g": 229,
+      "b": 229
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C26",
+    "name_zh": "",
+    "hex": "#3CAED8",
+    "rgb": {
+      "r": 60,
+      "g": 174,
+      "b": 216
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C27",
+    "name_zh": "",
+    "hex": "#D3DFFA",
+    "rgb": {
+      "r": 211,
+      "g": 223,
+      "b": 250
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C28",
+    "name_zh": "",
+    "hex": "#BBCFED",
+    "rgb": {
+      "r": 187,
+      "g": 207,
+      "b": 237
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "C29",
+    "name_zh": "",
+    "hex": "#34488E",
+    "rgb": {
+      "r": 52,
+      "g": 72,
+      "b": 142
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D1",
+    "name_zh": "",
+    "hex": "#AEB4F2",
+    "rgb": {
+      "r": 174,
+      "g": 180,
+      "b": 242
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D2",
+    "name_zh": "",
+    "hex": "#858EDD",
+    "rgb": {
+      "r": 133,
+      "g": 142,
+      "b": 221
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D3",
+    "name_zh": "",
+    "hex": "#2F54AF",
+    "rgb": {
+      "r": 47,
+      "g": 84,
+      "b": 175
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D4",
+    "name_zh": "",
+    "hex": "#182A84",
+    "rgb": {
+      "r": 24,
+      "g": 42,
+      "b": 132
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D5",
+    "name_zh": "",
+    "hex": "#B843C5",
+    "rgb": {
+      "r": 184,
+      "g": 67,
+      "b": 197
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D6",
+    "name_zh": "",
+    "hex": "#AC7BDE",
+    "rgb": {
+      "r": 172,
+      "g": 123,
+      "b": 222
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D7",
+    "name_zh": "",
+    "hex": "#8854B3",
+    "rgb": {
+      "r": 136,
+      "g": 84,
+      "b": 179
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D8",
+    "name_zh": "",
+    "hex": "#E2D3FF",
+    "rgb": {
+      "r": 226,
+      "g": 211,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D9",
+    "name_zh": "",
+    "hex": "#D5B9F8",
+    "rgb": {
+      "r": 213,
+      "g": 185,
+      "b": 248
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D10",
+    "name_zh": "",
+    "hex": "#361851",
+    "rgb": {
+      "r": 54,
+      "g": 24,
+      "b": 81
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D11",
+    "name_zh": "",
+    "hex": "#B9BAE1",
+    "rgb": {
+      "r": 185,
+      "g": 186,
+      "b": 225
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D12",
+    "name_zh": "",
+    "hex": "#DE9AD4",
+    "rgb": {
+      "r": 222,
+      "g": 154,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D13",
+    "name_zh": "",
+    "hex": "#B90095",
+    "rgb": {
+      "r": 185,
+      "g": 0,
+      "b": 149
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D14",
+    "name_zh": "",
+    "hex": "#8B279B",
+    "rgb": {
+      "r": 139,
+      "g": 39,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D15",
+    "name_zh": "",
+    "hex": "#2F1F90",
+    "rgb": {
+      "r": 47,
+      "g": 31,
+      "b": 144
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D16",
+    "name_zh": "",
+    "hex": "#E3E1EE",
+    "rgb": {
+      "r": 227,
+      "g": 225,
+      "b": 238
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D17",
+    "name_zh": "",
+    "hex": "#C4D4F6",
+    "rgb": {
+      "r": 196,
+      "g": 212,
+      "b": 246
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D18",
+    "name_zh": "",
+    "hex": "#A45EC7",
+    "rgb": {
+      "r": 164,
+      "g": 94,
+      "b": 199
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D19",
+    "name_zh": "",
+    "hex": "#D8C3D7",
+    "rgb": {
+      "r": 216,
+      "g": 195,
+      "b": 215
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D20",
+    "name_zh": "",
+    "hex": "#9C32B2",
+    "rgb": {
+      "r": 156,
+      "g": 50,
+      "b": 178
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D21",
+    "name_zh": "",
+    "hex": "#9A009B",
+    "rgb": {
+      "r": 154,
+      "g": 0,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D22",
+    "name_zh": "",
+    "hex": "#333A95",
+    "rgb": {
+      "r": 51,
+      "g": 58,
+      "b": 149
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D23",
+    "name_zh": "",
+    "hex": "#EBDAFC",
+    "rgb": {
+      "r": 235,
+      "g": 218,
+      "b": 252
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D24",
+    "name_zh": "",
+    "hex": "#7786E5",
+    "rgb": {
+      "r": 119,
+      "g": 134,
+      "b": 229
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D25",
+    "name_zh": "",
+    "hex": "#494FC7",
+    "rgb": {
+      "r": 73,
+      "g": 79,
+      "b": 199
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "D26",
+    "name_zh": "",
+    "hex": "#DFC2F8",
+    "rgb": {
+      "r": 223,
+      "g": 194,
+      "b": 248
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E1",
+    "name_zh": "",
+    "hex": "#FDD3CC",
+    "rgb": {
+      "r": 253,
+      "g": 211,
+      "b": 204
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E2",
+    "name_zh": "",
+    "hex": "#FEC0DF",
+    "rgb": {
+      "r": 254,
+      "g": 192,
+      "b": 223
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E3",
+    "name_zh": "",
+    "hex": "#FFB7E7",
+    "rgb": {
+      "r": 255,
+      "g": 183,
+      "b": 231
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E4",
+    "name_zh": "",
+    "hex": "#E8649E",
+    "rgb": {
+      "r": 232,
+      "g": 100,
+      "b": 158
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E5",
+    "name_zh": "",
+    "hex": "#F551A2",
+    "rgb": {
+      "r": 245,
+      "g": 81,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E6",
+    "name_zh": "",
+    "hex": "#F13D74",
+    "rgb": {
+      "r": 241,
+      "g": 61,
+      "b": 116
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E7",
+    "name_zh": "",
+    "hex": "#C63478",
+    "rgb": {
+      "r": 198,
+      "g": 52,
+      "b": 120
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E8",
+    "name_zh": "",
+    "hex": "#FFDBE9",
+    "rgb": {
+      "r": 255,
+      "g": 219,
+      "b": 233
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E9",
+    "name_zh": "",
+    "hex": "#E970CC",
+    "rgb": {
+      "r": 233,
+      "g": 112,
+      "b": 204
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E10",
+    "name_zh": "",
+    "hex": "#D33793",
+    "rgb": {
+      "r": 211,
+      "g": 55,
+      "b": 147
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E11",
+    "name_zh": "",
+    "hex": "#FCDDD2",
+    "rgb": {
+      "r": 252,
+      "g": 221,
+      "b": 210
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E12",
+    "name_zh": "",
+    "hex": "#F78FC3",
+    "rgb": {
+      "r": 247,
+      "g": 143,
+      "b": 195
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E13",
+    "name_zh": "",
+    "hex": "#B5006D",
+    "rgb": {
+      "r": 181,
+      "g": 0,
+      "b": 109
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E14",
+    "name_zh": "",
+    "hex": "#FFD1BA",
+    "rgb": {
+      "r": 255,
+      "g": 209,
+      "b": 186
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E15",
+    "name_zh": "",
+    "hex": "#F8C7C9",
+    "rgb": {
+      "r": 248,
+      "g": 199,
+      "b": 201
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E16",
+    "name_zh": "",
+    "hex": "#FFF3EB",
+    "rgb": {
+      "r": 255,
+      "g": 243,
+      "b": 235
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E17",
+    "name_zh": "",
+    "hex": "#FFE2EA",
+    "rgb": {
+      "r": 255,
+      "g": 226,
+      "b": 234
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E18",
+    "name_zh": "",
+    "hex": "#FFC7DB",
+    "rgb": {
+      "r": 255,
+      "g": 199,
+      "b": 219
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E19",
+    "name_zh": "",
+    "hex": "#FEBAD5",
+    "rgb": {
+      "r": 254,
+      "g": 186,
+      "b": 213
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E20",
+    "name_zh": "",
+    "hex": "#D8C7D1",
+    "rgb": {
+      "r": 216,
+      "g": 199,
+      "b": 209
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E21",
+    "name_zh": "",
+    "hex": "#BD9DA1",
+    "rgb": {
+      "r": 189,
+      "g": 157,
+      "b": 161
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E22",
+    "name_zh": "",
+    "hex": "#B785A1",
+    "rgb": {
+      "r": 183,
+      "g": 133,
+      "b": 161
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E23",
+    "name_zh": "",
+    "hex": "#937A8D",
+    "rgb": {
+      "r": 147,
+      "g": 122,
+      "b": 141
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "E24",
+    "name_zh": "",
+    "hex": "#E1BCE8",
+    "rgb": {
+      "r": 225,
+      "g": 188,
+      "b": 232
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F1",
+    "name_zh": "",
+    "hex": "#FD957B",
+    "rgb": {
+      "r": 253,
+      "g": 149,
+      "b": 123
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F2",
+    "name_zh": "",
+    "hex": "#FC3D46",
+    "rgb": {
+      "r": 252,
+      "g": 61,
+      "b": 70
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F3",
+    "name_zh": "",
+    "hex": "#F74941",
+    "rgb": {
+      "r": 247,
+      "g": 73,
+      "b": 65
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F4",
+    "name_zh": "",
+    "hex": "#FC283C",
+    "rgb": {
+      "r": 252,
+      "g": 40,
+      "b": 60
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F5",
+    "name_zh": "",
+    "hex": "#E7002F",
+    "rgb": {
+      "r": 231,
+      "g": 0,
+      "b": 47
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F6",
+    "name_zh": "",
+    "hex": "#943630",
+    "rgb": {
+      "r": 148,
+      "g": 54,
+      "b": 48
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F7",
+    "name_zh": "",
+    "hex": "#971937",
+    "rgb": {
+      "r": 151,
+      "g": 25,
+      "b": 55
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F8",
+    "name_zh": "",
+    "hex": "#BC0028",
+    "rgb": {
+      "r": 188,
+      "g": 0,
+      "b": 40
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F9",
+    "name_zh": "",
+    "hex": "#E2677A",
+    "rgb": {
+      "r": 226,
+      "g": 103,
+      "b": 122
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F10",
+    "name_zh": "",
+    "hex": "#8A4526",
+    "rgb": {
+      "r": 138,
+      "g": 69,
+      "b": 38
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F11",
+    "name_zh": "",
+    "hex": "#5A2121",
+    "rgb": {
+      "r": 90,
+      "g": 33,
+      "b": 33
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F12",
+    "name_zh": "",
+    "hex": "#FD4E6A",
+    "rgb": {
+      "r": 253,
+      "g": 78,
+      "b": 106
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F13",
+    "name_zh": "",
+    "hex": "#F35744",
+    "rgb": {
+      "r": 243,
+      "g": 87,
+      "b": 68
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F14",
+    "name_zh": "",
+    "hex": "#FFA9AD",
+    "rgb": {
+      "r": 255,
+      "g": 169,
+      "b": 173
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F15",
+    "name_zh": "",
+    "hex": "#D30022",
+    "rgb": {
+      "r": 211,
+      "g": 0,
+      "b": 34
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F16",
+    "name_zh": "",
+    "hex": "#FEC2A6",
+    "rgb": {
+      "r": 254,
+      "g": 194,
+      "b": 166
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F17",
+    "name_zh": "",
+    "hex": "#E69C79",
+    "rgb": {
+      "r": 230,
+      "g": 156,
+      "b": 121
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F18",
+    "name_zh": "",
+    "hex": "#D37C46",
+    "rgb": {
+      "r": 211,
+      "g": 124,
+      "b": 70
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F19",
+    "name_zh": "",
+    "hex": "#C1444A",
+    "rgb": {
+      "r": 193,
+      "g": 68,
+      "b": 74
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F20",
+    "name_zh": "",
+    "hex": "#CD9391",
+    "rgb": {
+      "r": 205,
+      "g": 147,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F21",
+    "name_zh": "",
+    "hex": "#F7B4C6",
+    "rgb": {
+      "r": 247,
+      "g": 180,
+      "b": 198
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F22",
+    "name_zh": "",
+    "hex": "#FDC0D0",
+    "rgb": {
+      "r": 253,
+      "g": 192,
+      "b": 208
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F23",
+    "name_zh": "",
+    "hex": "#F67E66",
+    "rgb": {
+      "r": 246,
+      "g": 126,
+      "b": 102
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F24",
+    "name_zh": "",
+    "hex": "#E698AA",
+    "rgb": {
+      "r": 230,
+      "g": 152,
+      "b": 170
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "F25",
+    "name_zh": "",
+    "hex": "#E54B4F",
+    "rgb": {
+      "r": 229,
+      "g": 75,
+      "b": 79
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G1",
+    "name_zh": "",
+    "hex": "#FFE2CE",
+    "rgb": {
+      "r": 255,
+      "g": 226,
+      "b": 206
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G2",
+    "name_zh": "",
+    "hex": "#FFC4AA",
+    "rgb": {
+      "r": 255,
+      "g": 196,
+      "b": 170
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G3",
+    "name_zh": "",
+    "hex": "#F4C3A5",
+    "rgb": {
+      "r": 244,
+      "g": 195,
+      "b": 165
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G4",
+    "name_zh": "",
+    "hex": "#E1B383",
+    "rgb": {
+      "r": 225,
+      "g": 179,
+      "b": 131
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G5",
+    "name_zh": "",
+    "hex": "#EDB045",
+    "rgb": {
+      "r": 237,
+      "g": 176,
+      "b": 69
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G6",
+    "name_zh": "",
+    "hex": "#E99C17",
+    "rgb": {
+      "r": 233,
+      "g": 156,
+      "b": 23
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G7",
+    "name_zh": "",
+    "hex": "#9D5B3E",
+    "rgb": {
+      "r": 157,
+      "g": 91,
+      "b": 62
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G8",
+    "name_zh": "",
+    "hex": "#753832",
+    "rgb": {
+      "r": 117,
+      "g": 56,
+      "b": 50
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G9",
+    "name_zh": "",
+    "hex": "#E6B483",
+    "rgb": {
+      "r": 230,
+      "g": 180,
+      "b": 131
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G10",
+    "name_zh": "",
+    "hex": "#D98C39",
+    "rgb": {
+      "r": 217,
+      "g": 140,
+      "b": 57
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G11",
+    "name_zh": "",
+    "hex": "#E0C593",
+    "rgb": {
+      "r": 224,
+      "g": 197,
+      "b": 147
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G12",
+    "name_zh": "",
+    "hex": "#FFC890",
+    "rgb": {
+      "r": 255,
+      "g": 200,
+      "b": 144
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G13",
+    "name_zh": "",
+    "hex": "#B7714A",
+    "rgb": {
+      "r": 183,
+      "g": 113,
+      "b": 74
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G14",
+    "name_zh": "",
+    "hex": "#8D614C",
+    "rgb": {
+      "r": 141,
+      "g": 97,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G15",
+    "name_zh": "",
+    "hex": "#FCF9E0",
+    "rgb": {
+      "r": 252,
+      "g": 249,
+      "b": 224
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G16",
+    "name_zh": "",
+    "hex": "#F2D9BA",
+    "rgb": {
+      "r": 242,
+      "g": 217,
+      "b": 186
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G17",
+    "name_zh": "",
+    "hex": "#78524B",
+    "rgb": {
+      "r": 120,
+      "g": 82,
+      "b": 75
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G18",
+    "name_zh": "",
+    "hex": "#FFE4CC",
+    "rgb": {
+      "r": 255,
+      "g": 228,
+      "b": 204
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G19",
+    "name_zh": "",
+    "hex": "#E07935",
+    "rgb": {
+      "r": 224,
+      "g": 121,
+      "b": 53
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G20",
+    "name_zh": "",
+    "hex": "#A94023",
+    "rgb": {
+      "r": 169,
+      "g": 64,
+      "b": 35
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "G21",
+    "name_zh": "",
+    "hex": "#B88558",
+    "rgb": {
+      "r": 184,
+      "g": 133,
+      "b": 88
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H1",
+    "name_zh": "",
+    "hex": "#FDFBFF",
+    "rgb": {
+      "r": 253,
+      "g": 251,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H2",
+    "name_zh": "",
+    "hex": "#FEFFFF",
+    "rgb": {
+      "r": 254,
+      "g": 255,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H3",
+    "name_zh": "",
+    "hex": "#B6B1BA",
+    "rgb": {
+      "r": 182,
+      "g": 177,
+      "b": 186
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H4",
+    "name_zh": "",
+    "hex": "#89858C",
+    "rgb": {
+      "r": 137,
+      "g": 133,
+      "b": 140
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H5",
+    "name_zh": "",
+    "hex": "#48464E",
+    "rgb": {
+      "r": 72,
+      "g": 70,
+      "b": 78
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H6",
+    "name_zh": "",
+    "hex": "#2F2B2F",
+    "rgb": {
+      "r": 47,
+      "g": 43,
+      "b": 47
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H7",
+    "name_zh": "",
+    "hex": "#000000",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H8",
+    "name_zh": "",
+    "hex": "#E7D6DB",
+    "rgb": {
+      "r": 231,
+      "g": 214,
+      "b": 219
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H9",
+    "name_zh": "",
+    "hex": "#EDEDED",
+    "rgb": {
+      "r": 237,
+      "g": 237,
+      "b": 237
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H10",
+    "name_zh": "",
+    "hex": "#EEE9EA",
+    "rgb": {
+      "r": 238,
+      "g": 233,
+      "b": 234
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H11",
+    "name_zh": "",
+    "hex": "#CECDD5",
+    "rgb": {
+      "r": 206,
+      "g": 205,
+      "b": 213
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H12",
+    "name_zh": "",
+    "hex": "#FFF5ED",
+    "rgb": {
+      "r": 255,
+      "g": 245,
+      "b": 237
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H13",
+    "name_zh": "",
+    "hex": "#F5ECD2",
+    "rgb": {
+      "r": 245,
+      "g": 236,
+      "b": 210
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H14",
+    "name_zh": "",
+    "hex": "#CFD7D3",
+    "rgb": {
+      "r": 207,
+      "g": 215,
+      "b": 211
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H15",
+    "name_zh": "",
+    "hex": "#98A6A8",
+    "rgb": {
+      "r": 152,
+      "g": 166,
+      "b": 168
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H16",
+    "name_zh": "",
+    "hex": "#1D1414",
+    "rgb": {
+      "r": 29,
+      "g": 20,
+      "b": 20
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H17",
+    "name_zh": "",
+    "hex": "#F1EDED",
+    "rgb": {
+      "r": 241,
+      "g": 237,
+      "b": 237
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H18",
+    "name_zh": "",
+    "hex": "#FFFDF0",
+    "rgb": {
+      "r": 255,
+      "g": 253,
+      "b": 240
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H19",
+    "name_zh": "",
+    "hex": "#F6EFE2",
+    "rgb": {
+      "r": 246,
+      "g": 239,
+      "b": 226
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H20",
+    "name_zh": "",
+    "hex": "#949FA3",
+    "rgb": {
+      "r": 148,
+      "g": 159,
+      "b": 163
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H21",
+    "name_zh": "",
+    "hex": "#FFFBE1",
+    "rgb": {
+      "r": 255,
+      "g": 251,
+      "b": 225
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H22",
+    "name_zh": "",
+    "hex": "#CACAD4",
+    "rgb": {
+      "r": 202,
+      "g": 202,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "H23",
+    "name_zh": "",
+    "hex": "#9A9D94",
+    "rgb": {
+      "r": 154,
+      "g": 157,
+      "b": 148
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M1",
+    "name_zh": "",
+    "hex": "#BCC6B8",
+    "rgb": {
+      "r": 188,
+      "g": 198,
+      "b": 184
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M2",
+    "name_zh": "",
+    "hex": "#8AA386",
+    "rgb": {
+      "r": 138,
+      "g": 163,
+      "b": 134
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M3",
+    "name_zh": "",
+    "hex": "#697D80",
+    "rgb": {
+      "r": 105,
+      "g": 125,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M4",
+    "name_zh": "",
+    "hex": "#E3D2BC",
+    "rgb": {
+      "r": 227,
+      "g": 210,
+      "b": 188
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M5",
+    "name_zh": "",
+    "hex": "#D0CCAA",
+    "rgb": {
+      "r": 208,
+      "g": 204,
+      "b": 170
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M6",
+    "name_zh": "",
+    "hex": "#B0A782",
+    "rgb": {
+      "r": 176,
+      "g": 167,
+      "b": 130
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M7",
+    "name_zh": "",
+    "hex": "#B4A497",
+    "rgb": {
+      "r": 180,
+      "g": 164,
+      "b": 151
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M8",
+    "name_zh": "",
+    "hex": "#B38281",
+    "rgb": {
+      "r": 179,
+      "g": 130,
+      "b": 129
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M9",
+    "name_zh": "",
+    "hex": "#A58767",
+    "rgb": {
+      "r": 165,
+      "g": 135,
+      "b": 103
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M10",
+    "name_zh": "",
+    "hex": "#C5B2BC",
+    "rgb": {
+      "r": 197,
+      "g": 178,
+      "b": 188
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M11",
+    "name_zh": "",
+    "hex": "#9F7594",
+    "rgb": {
+      "r": 159,
+      "g": 117,
+      "b": 148
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M12",
+    "name_zh": "",
+    "hex": "#644749",
+    "rgb": {
+      "r": 100,
+      "g": 71,
+      "b": 73
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M13",
+    "name_zh": "",
+    "hex": "#D19066",
+    "rgb": {
+      "r": 209,
+      "g": 144,
+      "b": 102
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M14",
+    "name_zh": "",
+    "hex": "#C77362",
+    "rgb": {
+      "r": 199,
+      "g": 115,
+      "b": 98
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "M15",
+    "name_zh": "",
+    "hex": "#757D78",
+    "rgb": {
+      "r": 117,
+      "g": 125,
+      "b": 120
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P1",
+    "name_zh": "",
+    "hex": "#FCF7F8",
+    "rgb": {
+      "r": 252,
+      "g": 247,
+      "b": 248
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P2",
+    "name_zh": "",
+    "hex": "#B0A9AC",
+    "rgb": {
+      "r": 176,
+      "g": 169,
+      "b": 172
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P3",
+    "name_zh": "",
+    "hex": "#AFDCAB",
+    "rgb": {
+      "r": 175,
+      "g": 220,
+      "b": 171
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P4",
+    "name_zh": "",
+    "hex": "#FEA49F",
+    "rgb": {
+      "r": 254,
+      "g": 164,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P5",
+    "name_zh": "",
+    "hex": "#EE8C3E",
+    "rgb": {
+      "r": 238,
+      "g": 140,
+      "b": 62
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P6",
+    "name_zh": "",
+    "hex": "#5FD0A7",
+    "rgb": {
+      "r": 95,
+      "g": 208,
+      "b": 167
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P7",
+    "name_zh": "",
+    "hex": "#EB9270",
+    "rgb": {
+      "r": 235,
+      "g": 146,
+      "b": 112
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P8",
+    "name_zh": "",
+    "hex": "#F0D958",
+    "rgb": {
+      "r": 240,
+      "g": 217,
+      "b": 88
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P9",
+    "name_zh": "",
+    "hex": "#D9D9D9",
+    "rgb": {
+      "r": 217,
+      "g": 217,
+      "b": 217
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P10",
+    "name_zh": "",
+    "hex": "#D9C7EA",
+    "rgb": {
+      "r": 217,
+      "g": 199,
+      "b": 234
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P11",
+    "name_zh": "",
+    "hex": "#F3ECC9",
+    "rgb": {
+      "r": 243,
+      "g": 236,
+      "b": 201
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P12",
+    "name_zh": "",
+    "hex": "#E6EEF2",
+    "rgb": {
+      "r": 230,
+      "g": 238,
+      "b": 242
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P13",
+    "name_zh": "",
+    "hex": "#AACBEF",
+    "rgb": {
+      "r": 170,
+      "g": 203,
+      "b": 239
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P14",
+    "name_zh": "",
+    "hex": "#337680",
+    "rgb": {
+      "r": 51,
+      "g": 118,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P15",
+    "name_zh": "",
+    "hex": "#668575",
+    "rgb": {
+      "r": 102,
+      "g": 133,
+      "b": 117
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P16",
+    "name_zh": "",
+    "hex": "#FEBF45",
+    "rgb": {
+      "r": 254,
+      "g": 191,
+      "b": 69
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P17",
+    "name_zh": "",
+    "hex": "#FEA324",
+    "rgb": {
+      "r": 254,
+      "g": 163,
+      "b": 36
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P18",
+    "name_zh": "",
+    "hex": "#FEB89F",
+    "rgb": {
+      "r": 254,
+      "g": 184,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P19",
+    "name_zh": "",
+    "hex": "#FFFEEC",
+    "rgb": {
+      "r": 255,
+      "g": 254,
+      "b": 236
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P20",
+    "name_zh": "",
+    "hex": "#FEBECF",
+    "rgb": {
+      "r": 254,
+      "g": 190,
+      "b": 207
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P21",
+    "name_zh": "",
+    "hex": "#ECBEBF",
+    "rgb": {
+      "r": 236,
+      "g": 190,
+      "b": 191
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P22",
+    "name_zh": "",
+    "hex": "#E4A89F",
+    "rgb": {
+      "r": 228,
+      "g": 168,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "P23",
+    "name_zh": "",
+    "hex": "#A56268",
+    "rgb": {
+      "r": 165,
+      "g": 98,
+      "b": 104
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Q1",
+    "name_zh": "",
+    "hex": "#F2A5E8",
+    "rgb": {
+      "r": 242,
+      "g": 165,
+      "b": 232
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Q2",
+    "name_zh": "",
+    "hex": "#E9EC91",
+    "rgb": {
+      "r": 233,
+      "g": 236,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Q3",
+    "name_zh": "",
+    "hex": "#FFFF00",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Q4",
+    "name_zh": "",
+    "hex": "#FFEBFA",
+    "rgb": {
+      "r": 255,
+      "g": 235,
+      "b": 250
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Q5",
+    "name_zh": "",
+    "hex": "#76CEDE",
+    "rgb": {
+      "r": 118,
+      "g": 206,
+      "b": 222
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R1",
+    "name_zh": "",
+    "hex": "#D50D21",
+    "rgb": {
+      "r": 213,
+      "g": 13,
+      "b": 33
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R2",
+    "name_zh": "",
+    "hex": "#F92F83",
+    "rgb": {
+      "r": 249,
+      "g": 47,
+      "b": 131
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R3",
+    "name_zh": "",
+    "hex": "#FD8324",
+    "rgb": {
+      "r": 253,
+      "g": 131,
+      "b": 36
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R4",
+    "name_zh": "",
+    "hex": "#F8EC31",
+    "rgb": {
+      "r": 248,
+      "g": 236,
+      "b": 49
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R5",
+    "name_zh": "",
+    "hex": "#35C75B",
+    "rgb": {
+      "r": 53,
+      "g": 199,
+      "b": 91
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R6",
+    "name_zh": "",
+    "hex": "#238891",
+    "rgb": {
+      "r": 35,
+      "g": 136,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R7",
+    "name_zh": "",
+    "hex": "#19779D",
+    "rgb": {
+      "r": 25,
+      "g": 119,
+      "b": 157
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R8",
+    "name_zh": "",
+    "hex": "#1A60C3",
+    "rgb": {
+      "r": 26,
+      "g": 96,
+      "b": 195
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R9",
+    "name_zh": "",
+    "hex": "#9A56B4",
+    "rgb": {
+      "r": 154,
+      "g": 86,
+      "b": 180
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R10",
+    "name_zh": "",
+    "hex": "#FFDB4C",
+    "rgb": {
+      "r": 255,
+      "g": 219,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R11",
+    "name_zh": "",
+    "hex": "#FFEBFA",
+    "rgb": {
+      "r": 255,
+      "g": 235,
+      "b": 250
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R12",
+    "name_zh": "",
+    "hex": "#D8D5CE",
+    "rgb": {
+      "r": 216,
+      "g": 213,
+      "b": 206
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R13",
+    "name_zh": "",
+    "hex": "#55514C",
+    "rgb": {
+      "r": 85,
+      "g": 81,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R14",
+    "name_zh": "",
+    "hex": "#9FE4DF",
+    "rgb": {
+      "r": 159,
+      "g": 228,
+      "b": 223
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R15",
+    "name_zh": "",
+    "hex": "#77CEE9",
+    "rgb": {
+      "r": 119,
+      "g": 206,
+      "b": 233
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R16",
+    "name_zh": "",
+    "hex": "#3ECFCA",
+    "rgb": {
+      "r": 62,
+      "g": 207,
+      "b": 202
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R17",
+    "name_zh": "",
+    "hex": "#4A867A",
+    "rgb": {
+      "r": 74,
+      "g": 134,
+      "b": 122
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R18",
+    "name_zh": "",
+    "hex": "#7FCD9D",
+    "rgb": {
+      "r": 127,
+      "g": 205,
+      "b": 157
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R19",
+    "name_zh": "",
+    "hex": "#CDE55D",
+    "rgb": {
+      "r": 205,
+      "g": 229,
+      "b": 93
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R20",
+    "name_zh": "",
+    "hex": "#E8C7B4",
+    "rgb": {
+      "r": 232,
+      "g": 199,
+      "b": 180
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R21",
+    "name_zh": "",
+    "hex": "#AD6F3C",
+    "rgb": {
+      "r": 173,
+      "g": 111,
+      "b": 60
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R22",
+    "name_zh": "",
+    "hex": "#6C372F",
+    "rgb": {
+      "r": 108,
+      "g": 55,
+      "b": 47
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R23",
+    "name_zh": "",
+    "hex": "#FEB872",
+    "rgb": {
+      "r": 254,
+      "g": 184,
+      "b": 114
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R24",
+    "name_zh": "",
+    "hex": "#F3C1C0",
+    "rgb": {
+      "r": 243,
+      "g": 193,
+      "b": 192
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R25",
+    "name_zh": "",
+    "hex": "#C9675E",
+    "rgb": {
+      "r": 201,
+      "g": 103,
+      "b": 94
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R26",
+    "name_zh": "",
+    "hex": "#D293BE",
+    "rgb": {
+      "r": 210,
+      "g": 147,
+      "b": 190
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R27",
+    "name_zh": "",
+    "hex": "#EA8CB1",
+    "rgb": {
+      "r": 234,
+      "g": 140,
+      "b": 177
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "R28",
+    "name_zh": "",
+    "hex": "#9C87D6",
+    "rgb": {
+      "r": 156,
+      "g": 135,
+      "b": 214
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "T1",
+    "name_zh": "",
+    "hex": "#FFFFFF",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Y1",
+    "name_zh": "",
+    "hex": "#FD6FB4",
+    "rgb": {
+      "r": 253,
+      "g": 111,
+      "b": 180
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Y2",
+    "name_zh": "",
+    "hex": "#FEB481",
+    "rgb": {
+      "r": 254,
+      "g": 180,
+      "b": 129
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Y3",
+    "name_zh": "",
+    "hex": "#D7FAA0",
+    "rgb": {
+      "r": 215,
+      "g": 250,
+      "b": 160
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Y4",
+    "name_zh": "",
+    "hex": "#8BDBFA",
+    "rgb": {
+      "r": 139,
+      "g": 219,
+      "b": 250
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "Y5",
+    "name_zh": "",
+    "hex": "#E987EA",
+    "rgb": {
+      "r": 233,
+      "g": 135,
+      "b": 234
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "ZG1",
+    "name_zh": "",
+    "hex": "#DAABB3",
+    "rgb": {
+      "r": 218,
+      "g": 171,
+      "b": 179
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "ZG2",
+    "name_zh": "",
+    "hex": "#D6AA87",
+    "rgb": {
+      "r": 214,
+      "g": 170,
+      "b": 135
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "ZG3",
+    "name_zh": "",
+    "hex": "#C1BD8D",
+    "rgb": {
+      "r": 193,
+      "g": 189,
+      "b": 141
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "ZG4",
+    "name_zh": "",
+    "hex": "#96869F",
+    "rgb": {
+      "r": 150,
+      "g": 134,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "ZG5",
+    "name_zh": "",
+    "hex": "#8490A6",
+    "rgb": {
+      "r": 132,
+      "g": 144,
+      "b": 166
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "ZG6",
+    "name_zh": "",
+    "hex": "#94BFE2",
+    "rgb": {
+      "r": 148,
+      "g": 191,
+      "b": 226
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "ZG7",
+    "name_zh": "",
+    "hex": "#E2A9D2",
+    "rgb": {
+      "r": 226,
+      "g": 169,
+      "b": 210
+    }
+  },
+  {
+    "brand": "Mard",
+    "code": "ZG8",
+    "name_zh": "",
+    "hex": "#AB91C0",
+    "rgb": {
+      "r": 171,
+      "g": 145,
+      "b": 192
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S01",
+    "name_zh": "White",
+    "hex": "#FFFFFF",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S77",
+    "name_zh": "Ghost White",
+    "hex": "#EFEFEF",
+    "rgb": {
+      "r": 239,
+      "g": 239,
+      "b": 239
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S78",
+    "name_zh": "Ash Gray",
+    "hex": "#D1D1D1",
+    "rgb": {
+      "r": 209,
+      "g": 209,
+      "b": 209
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S79",
+    "name_zh": "Light Gray / [Gray 1]",
+    "hex": "#BBBCBC",
+    "rgb": {
+      "r": 187,
+      "g": 188,
+      "b": 188
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S07",
+    "name_zh": "Gray / [Gray 2]",
+    "hex": "#9B9B9B",
+    "rgb": {
+      "r": 155,
+      "g": 155,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S43",
+    "name_zh": "Dark Gray / [Gray 3]",
+    "hex": "#767777",
+    "rgb": {
+      "r": 118,
+      "g": 119,
+      "b": 119
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S89",
+    "name_zh": "Charcoal Gray / [Gray 4]",
+    "hex": "#484949",
+    "rgb": {
+      "r": 72,
+      "g": 73,
+      "b": 73
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S69",
+    "name_zh": "Mine Shaft",
+    "hex": "#23282B",
+    "rgb": {
+      "r": 35,
+      "g": 40,
+      "b": 43
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S13",
+    "name_zh": "Black",
+    "hex": "#000000",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S42",
+    "name_zh": "Silver",
+    "hex": "#A09F9D",
+    "rgb": {
+      "r": 160,
+      "g": 159,
+      "b": 157
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S41",
+    "name_zh": "Copper",
+    "hex": "#9A5516",
+    "rgb": {
+      "r": 154,
+      "g": 85,
+      "b": 22
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S63",
+    "name_zh": "Metallic Gold",
+    "hex": "#4C5914",
+    "rgb": {
+      "r": 76,
+      "g": 89,
+      "b": 20
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S52",
+    "name_zh": "Picasso",
+    "hex": "#F2F0A1",
+    "rgb": {
+      "r": 242,
+      "g": 240,
+      "b": 161
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S29",
+    "name_zh": "Pastel Yellow",
+    "hex": "#F6EB61",
+    "rgb": {
+      "r": 246,
+      "g": 235,
+      "b": 97
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S14",
+    "name_zh": "Sandstorm",
+    "hex": "#FAE053",
+    "rgb": {
+      "r": 250,
+      "g": 224,
+      "b": 83
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S27",
+    "name_zh": "Yellow",
+    "hex": "#FFD100",
+    "rgb": {
+      "r": 255,
+      "g": 209,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S48",
+    "name_zh": "Corn",
+    "hex": "#FFC72C",
+    "rgb": {
+      "r": 255,
+      "g": 199,
+      "b": 44
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S86",
+    "name_zh": "Goldenrod",
+    "hex": "#EAAA00",
+    "rgb": {
+      "r": 234,
+      "g": 170,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S90",
+    "name_zh": "Pastel orange",
+    "hex": "#FFC56E",
+    "rgb": {
+      "r": 255,
+      "g": 197,
+      "b": 110
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S03",
+    "name_zh": "Tangerine",
+    "hex": "#F6AD4C",
+    "rgb": {
+      "r": 246,
+      "g": 173,
+      "b": 76
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S39",
+    "name_zh": "Yellow Orange",
+    "hex": "#ED8B00",
+    "rgb": {
+      "r": 237,
+      "g": 139,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S56",
+    "name_zh": "Bright Carrot",
+    "hex": "#FF6A13",
+    "rgb": {
+      "r": 255,
+      "g": 106,
+      "b": 19
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S04",
+    "name_zh": "Orange",
+    "hex": "#FF671F",
+    "rgb": {
+      "r": 255,
+      "g": 103,
+      "b": 31
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S66",
+    "name_zh": "Blaze Orange",
+    "hex": "#F4633A",
+    "rgb": {
+      "r": 244,
+      "g": 99,
+      "b": 58
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S87",
+    "name_zh": "Coral Red",
+    "hex": "#FF6D6A",
+    "rgb": {
+      "r": 255,
+      "g": 109,
+      "b": 106
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S02",
+    "name_zh": "Burning Sand",
+    "hex": "#FFA38B",
+    "rgb": {
+      "r": 255,
+      "g": 163,
+      "b": 139
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S50",
+    "name_zh": "Mandys Pink",
+    "hex": "#FAAA8D",
+    "rgb": {
+      "r": 250,
+      "g": 170,
+      "b": 141
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S35",
+    "name_zh": "Mona Lisa",
+    "hex": "#F7CED7",
+    "rgb": {
+      "r": 247,
+      "g": 206,
+      "b": 215
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S28",
+    "name_zh": "Lily Pink",
+    "hex": "#EAB8E4",
+    "rgb": {
+      "r": 234,
+      "g": 184,
+      "b": 228
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S40",
+    "name_zh": "Carnation Pink",
+    "hex": "#F1A7DC",
+    "rgb": {
+      "r": 241,
+      "g": 167,
+      "b": 220
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S06",
+    "name_zh": "Raspberry Pink",
+    "hex": "#EC86D0",
+    "rgb": {
+      "r": 236,
+      "g": 134,
+      "b": 208
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S25",
+    "name_zh": "Hot Pink",
+    "hex": "#FF34B3",
+    "rgb": {
+      "r": 255,
+      "g": 52,
+      "b": 179
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S26",
+    "name_zh": "Magenta",
+    "hex": "#DB2152",
+    "rgb": {
+      "r": 219,
+      "g": 33,
+      "b": 82
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S05",
+    "name_zh": "Tall Poppy",
+    "hex": "#E10600",
+    "rgb": {
+      "r": 225,
+      "g": 6,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S34",
+    "name_zh": "Red",
+    "hex": "#BA0C2F",
+    "rgb": {
+      "r": 186,
+      "g": 12,
+      "b": 47
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S58",
+    "name_zh": "Paprika",
+    "hex": "#A50034",
+    "rgb": {
+      "r": 165,
+      "g": 0,
+      "b": 52
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S38",
+    "name_zh": "Burgundy",
+    "hex": "#AB2556",
+    "rgb": {
+      "r": 171,
+      "g": 37,
+      "b": 86
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S49",
+    "name_zh": "Mulberry Wood",
+    "hex": "#72195F",
+    "rgb": {
+      "r": 114,
+      "g": 25,
+      "b": 95
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S88",
+    "name_zh": "Dark Pink",
+    "hex": "#DA1884",
+    "rgb": {
+      "r": 218,
+      "g": 24,
+      "b": 132
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S67",
+    "name_zh": "Vanilla",
+    "hex": "#F3CFB3",
+    "rgb": {
+      "r": 243,
+      "g": 207,
+      "b": 179
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S18",
+    "name_zh": "Sand",
+    "hex": "#CC9966",
+    "rgb": {
+      "r": 204,
+      "g": 153,
+      "b": 102
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S65",
+    "name_zh": "Canary",
+    "hex": "#F3EA5D",
+    "rgb": {
+      "r": 243,
+      "g": 234,
+      "b": 93
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S46",
+    "name_zh": "Bright Green",
+    "hex": "#73D33C",
+    "rgb": {
+      "r": 115,
+      "g": 211,
+      "b": 60
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S08",
+    "name_zh": "Emerald",
+    "hex": "#24DE5B",
+    "rgb": {
+      "r": 36,
+      "g": 222,
+      "b": 91
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S61",
+    "name_zh": "Key Lemon Pie",
+    "hex": "#CEDC00",
+    "rgb": {
+      "r": 206,
+      "g": 220,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S70",
+    "name_zh": "Dark Algae",
+    "hex": "#9BBC11",
+    "rgb": {
+      "r": 155,
+      "g": 188,
+      "b": 17
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S80",
+    "name_zh": "Dark Olive",
+    "hex": "#999B30",
+    "rgb": {
+      "r": 153,
+      "g": 155,
+      "b": 48
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S55",
+    "name_zh": "Pistachio",
+    "hex": "#ADDC91",
+    "rgb": {
+      "r": 173,
+      "g": 220,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S21",
+    "name_zh": "Pastel Green",
+    "hex": "#87D839",
+    "rgb": {
+      "r": 135,
+      "g": 216,
+      "b": 57
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S20",
+    "name_zh": "Green",
+    "hex": "#249E6B",
+    "rgb": {
+      "r": 36,
+      "g": 158,
+      "b": 107
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S71",
+    "name_zh": "Jade Green",
+    "hex": "#00852B",
+    "rgb": {
+      "r": 0,
+      "g": 133,
+      "b": 43
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S62",
+    "name_zh": "Green Tea",
+    "hex": "#007C58",
+    "rgb": {
+      "r": 0,
+      "g": 124,
+      "b": 88
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S09",
+    "name_zh": "Dark Green",
+    "hex": "#00685E",
+    "rgb": {
+      "r": 0,
+      "g": 104,
+      "b": 94
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S91",
+    "name_zh": "Brunswick Green",
+    "hex": "#183028",
+    "rgb": {
+      "r": 24,
+      "g": 48,
+      "b": 40
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S33",
+    "name_zh": "Maverick",
+    "hex": "#C5B4E3",
+    "rgb": {
+      "r": 197,
+      "g": 180,
+      "b": 227
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S60",
+    "name_zh": "Lavender",
+    "hex": "#A77BCA",
+    "rgb": {
+      "r": 167,
+      "g": 123,
+      "b": 202
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S12",
+    "name_zh": "Pastel Lavender",
+    "hex": "#A05EB5",
+    "rgb": {
+      "r": 160,
+      "g": 94,
+      "b": 181
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S23",
+    "name_zh": "Royal Purple",
+    "hex": "#64359B",
+    "rgb": {
+      "r": 100,
+      "g": 53,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S59",
+    "name_zh": "Butterfly Bush",
+    "hex": "#4A1F87",
+    "rgb": {
+      "r": 74,
+      "g": 31,
+      "b": 135
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S22",
+    "name_zh": "Purple",
+    "hex": "#330072",
+    "rgb": {
+      "r": 51,
+      "g": 0,
+      "b": 114
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S64",
+    "name_zh": "Black Rock",
+    "hex": "#050849",
+    "rgb": {
+      "r": 5,
+      "g": 8,
+      "b": 73
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S44",
+    "name_zh": "Sky Blue",
+    "hex": "#8DC8E8",
+    "rgb": {
+      "r": 141,
+      "g": 200,
+      "b": 232
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S10",
+    "name_zh": "baby Blue",
+    "hex": "#41B6E6",
+    "rgb": {
+      "r": 65,
+      "g": 182,
+      "b": 230
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S53",
+    "name_zh": "Blue Enchantress",
+    "hex": "#69B3E7",
+    "rgb": {
+      "r": 105,
+      "g": 179,
+      "b": 231
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S54",
+    "name_zh": "Light Blue",
+    "hex": "#0090DA",
+    "rgb": {
+      "r": 0,
+      "g": 144,
+      "b": 218
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S24",
+    "name_zh": "True Blue",
+    "hex": "#147BD1",
+    "rgb": {
+      "r": 20,
+      "g": 123,
+      "b": 209
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S11",
+    "name_zh": "Dark Blue",
+    "hex": "#003399",
+    "rgb": {
+      "r": 0,
+      "g": 51,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S30",
+    "name_zh": "Shadow Green",
+    "hex": "#99D6EA",
+    "rgb": {
+      "r": 153,
+      "g": 214,
+      "b": 234
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S31",
+    "name_zh": "Sea Mist",
+    "hex": "#9EE5B0",
+    "rgb": {
+      "r": 158,
+      "g": 229,
+      "b": 176
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S37",
+    "name_zh": "Blue-Green",
+    "hex": "#71D8BF",
+    "rgb": {
+      "r": 113,
+      "g": 216,
+      "b": 191
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S72",
+    "name_zh": "Light Sea Blue",
+    "hex": "#59D5D8",
+    "rgb": {
+      "r": 89,
+      "g": 213,
+      "b": 216
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S45",
+    "name_zh": "Medium Turquoise",
+    "hex": "#00B2A9",
+    "rgb": {
+      "r": 0,
+      "g": 178,
+      "b": 169
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S76",
+    "name_zh": "Sea Blue",
+    "hex": "#00AEC7",
+    "rgb": {
+      "r": 0,
+      "g": 174,
+      "b": 199
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S73",
+    "name_zh": "Steel Blue",
+    "hex": "#48A9C5",
+    "rgb": {
+      "r": 72,
+      "g": 169,
+      "b": 197
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S74",
+    "name_zh": "Azure",
+    "hex": "#00AED6",
+    "rgb": {
+      "r": 0,
+      "g": 174,
+      "b": 214
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S75",
+    "name_zh": "Dark Steel Blue",
+    "hex": "#0085AD",
+    "rgb": {
+      "r": 0,
+      "g": 133,
+      "b": 173
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S84",
+    "name_zh": "Deep Chestnut",
+    "hex": "#AA5761",
+    "rgb": {
+      "r": 170,
+      "g": 87,
+      "b": 97
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S36",
+    "name_zh": "Old Pink",
+    "hex": "#C9809E",
+    "rgb": {
+      "r": 201,
+      "g": 128,
+      "b": 158
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S19",
+    "name_zh": "Bubble Gum",
+    "hex": "#FCBFA9",
+    "rgb": {
+      "r": 252,
+      "g": 191,
+      "b": 169
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S51",
+    "name_zh": "Spring Sun",
+    "hex": "#FCFBCD",
+    "rgb": {
+      "r": 252,
+      "g": 251,
+      "b": 205
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S32",
+    "name_zh": "Beeswax",
+    "hex": "#FFE780",
+    "rgb": {
+      "r": 255,
+      "g": 231,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S68",
+    "name_zh": "Tan",
+    "hex": "#E1C078",
+    "rgb": {
+      "r": 225,
+      "g": 192,
+      "b": 120
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S81",
+    "name_zh": "Deer",
+    "hex": "#CDB277",
+    "rgb": {
+      "r": 205,
+      "g": 178,
+      "b": 119
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S82",
+    "name_zh": "Clay",
+    "hex": "#B58150",
+    "rgb": {
+      "r": 181,
+      "g": 129,
+      "b": 80
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S17",
+    "name_zh": "Light Brown",
+    "hex": "#7B4D35",
+    "rgb": {
+      "r": 123,
+      "g": 77,
+      "b": 53
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S16",
+    "name_zh": "Brown",
+    "hex": "#5C4738",
+    "rgb": {
+      "r": 92,
+      "g": 71,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S85",
+    "name_zh": "Red Wine",
+    "hex": "#42031A",
+    "rgb": {
+      "r": 66,
+      "g": 3,
+      "b": 26
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S15",
+    "name_zh": "Redwood",
+    "hex": "#793E2C",
+    "rgb": {
+      "r": 121,
+      "g": 62,
+      "b": 44
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S57",
+    "name_zh": "Buccaneer",
+    "hex": "#A4493D",
+    "rgb": {
+      "r": 164,
+      "g": 73,
+      "b": 61
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S83",
+    "name_zh": "Sienna",
+    "hex": "#B86125",
+    "rgb": {
+      "r": 184,
+      "g": 97,
+      "b": 37
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S47",
+    "name_zh": "Marigold",
+    "hex": "#B47E00",
+    "rgb": {
+      "r": 180,
+      "g": 126,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S92",
+    "name_zh": "Dandelion",
+    "hex": "#DEB947",
+    "rgb": {
+      "r": 222,
+      "g": 185,
+      "b": 71
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S93",
+    "name_zh": "Pale Skin",
+    "hex": "#DAB698",
+    "rgb": {
+      "r": 218,
+      "g": 182,
+      "b": 152
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S94",
+    "name_zh": "Warm Blush",
+    "hex": "#F4A999",
+    "rgb": {
+      "r": 244,
+      "g": 169,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S95",
+    "name_zh": "Salmon",
+    "hex": "#EE7D67",
+    "rgb": {
+      "r": 238,
+      "g": 125,
+      "b": 103
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S96",
+    "name_zh": "Apricot",
+    "hex": "#F08661",
+    "rgb": {
+      "r": 240,
+      "g": 134,
+      "b": 97
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S97",
+    "name_zh": "Papaya",
+    "hex": "#D4722A",
+    "rgb": {
+      "r": 212,
+      "g": 114,
+      "b": 42
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S98",
+    "name_zh": "Himalaya Blue",
+    "hex": "#64ACDF",
+    "rgb": {
+      "r": 100,
+      "g": 172,
+      "b": 223
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S99",
+    "name_zh": "Waterfall",
+    "hex": "#64C2DC",
+    "rgb": {
+      "r": 100,
+      "g": 194,
+      "b": 220
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S100",
+    "name_zh": "Lagoon",
+    "hex": "#4F9FB3",
+    "rgb": {
+      "r": 79,
+      "g": 159,
+      "b": 179
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S101",
+    "name_zh": "Electric Blue",
+    "hex": "#3196DD",
+    "rgb": {
+      "r": 49,
+      "g": 150,
+      "b": 221
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S102",
+    "name_zh": "Pool Blue",
+    "hex": "#1B6CB6",
+    "rgb": {
+      "r": 27,
+      "g": 108,
+      "b": 182
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S103",
+    "name_zh": "Caribbian Blue",
+    "hex": "#083980",
+    "rgb": {
+      "r": 8,
+      "g": 57,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S104",
+    "name_zh": "Deep Water",
+    "hex": "#0A668B",
+    "rgb": {
+      "r": 10,
+      "g": 102,
+      "b": 139
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S105",
+    "name_zh": "Petrol Blue",
+    "hex": "#085B6E",
+    "rgb": {
+      "r": 8,
+      "g": 91,
+      "b": 110
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S106",
+    "name_zh": "Wegdewood Blue",
+    "hex": "#004E78",
+    "rgb": {
+      "r": 0,
+      "g": 78,
+      "b": 120
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S107",
+    "name_zh": "Pond Blue",
+    "hex": "#005574",
+    "rgb": {
+      "r": 0,
+      "g": 85,
+      "b": 116
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S108",
+    "name_zh": "Seashell Beige",
+    "hex": "#CCBE80",
+    "rgb": {
+      "r": 204,
+      "g": 190,
+      "b": 128
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S109",
+    "name_zh": "Beige",
+    "hex": "#A49350",
+    "rgb": {
+      "r": 164,
+      "g": 147,
+      "b": 80
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S110",
+    "name_zh": "Beach Beige",
+    "hex": "#9E883C",
+    "rgb": {
+      "r": 158,
+      "g": 136,
+      "b": 60
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S111",
+    "name_zh": "Caffe Latte",
+    "hex": "#766C2B",
+    "rgb": {
+      "r": 118,
+      "g": 108,
+      "b": 43
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S112",
+    "name_zh": "Oaktree Brown",
+    "hex": "#795F26",
+    "rgb": {
+      "r": 121,
+      "g": 95,
+      "b": 38
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S113",
+    "name_zh": "Khaki",
+    "hex": "#BAB8A2",
+    "rgb": {
+      "r": 186,
+      "g": 184,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S114",
+    "name_zh": "Light Greengray",
+    "hex": "#728C54",
+    "rgb": {
+      "r": 114,
+      "g": 140,
+      "b": 84
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S115",
+    "name_zh": "Mossy Green",
+    "hex": "#7E7C44",
+    "rgb": {
+      "r": 126,
+      "g": 124,
+      "b": 68
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S116",
+    "name_zh": "Earth Green",
+    "hex": "#64692E",
+    "rgb": {
+      "r": 100,
+      "g": 105,
+      "b": 46
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S117",
+    "name_zh": "Sage Green",
+    "hex": "#4E582C",
+    "rgb": {
+      "r": 78,
+      "g": 88,
+      "b": 44
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S118",
+    "name_zh": "Pinetree Green",
+    "hex": "#4A5E2D",
+    "rgb": {
+      "r": 74,
+      "g": 94,
+      "b": 45
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S119",
+    "name_zh": "Frosty Blue",
+    "hex": "#71C452",
+    "rgb": {
+      "r": 113,
+      "g": 196,
+      "b": 82
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S120",
+    "name_zh": "Polar Mint",
+    "hex": "#66CC99",
+    "rgb": {
+      "r": 102,
+      "g": 204,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S121",
+    "name_zh": "Celadon Green",
+    "hex": "#569A83",
+    "rgb": {
+      "r": 86,
+      "g": 154,
+      "b": 131
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S122",
+    "name_zh": "Eucalyptus",
+    "hex": "#14C25B",
+    "rgb": {
+      "r": 20,
+      "g": 194,
+      "b": 91
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S123",
+    "name_zh": "Clover Field",
+    "hex": "#18A818",
+    "rgb": {
+      "r": 24,
+      "g": 168,
+      "b": 24
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S124",
+    "name_zh": "Pooltable Felt",
+    "hex": "#04552E",
+    "rgb": {
+      "r": 4,
+      "g": 85,
+      "b": 46
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S125",
+    "name_zh": "Snake Green",
+    "hex": "#136B5A",
+    "rgb": {
+      "r": 19,
+      "g": 107,
+      "b": 90
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S126",
+    "name_zh": "Dark Eucalyptus",
+    "hex": "#054641",
+    "rgb": {
+      "r": 5,
+      "g": 70,
+      "b": 65
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S127",
+    "name_zh": "Marsmallow Rose",
+    "hex": "#D9B6D6",
+    "rgb": {
+      "r": 217,
+      "g": 182,
+      "b": 214
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S128",
+    "name_zh": "Light Grape",
+    "hex": "#AD62A4",
+    "rgb": {
+      "r": 173,
+      "g": 98,
+      "b": 164
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S129",
+    "name_zh": "Rosebud Pink",
+    "hex": "#E68CA3",
+    "rgb": {
+      "r": 230,
+      "g": 140,
+      "b": 163
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S130",
+    "name_zh": "Fuschia",
+    "hex": "#DE5479",
+    "rgb": {
+      "r": 222,
+      "g": 84,
+      "b": 121
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S131",
+    "name_zh": "Candy Violet",
+    "hex": "#9E82BA",
+    "rgb": {
+      "r": 158,
+      "g": 130,
+      "b": 186
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S132",
+    "name_zh": "Flamingo",
+    "hex": "#E8416B",
+    "rgb": {
+      "r": 232,
+      "g": 65,
+      "b": 107
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S133",
+    "name_zh": "Pink Plum",
+    "hex": "#B7388F",
+    "rgb": {
+      "r": 183,
+      "g": 56,
+      "b": 143
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S134",
+    "name_zh": "Amethyst",
+    "hex": "#581F7E",
+    "rgb": {
+      "r": 88,
+      "g": 31,
+      "b": 126
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S135",
+    "name_zh": "Moonlight Blue",
+    "hex": "#8CA3D4",
+    "rgb": {
+      "r": 140,
+      "g": 163,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S136",
+    "name_zh": "Summer Rain",
+    "hex": "#9A9ACC",
+    "rgb": {
+      "r": 154,
+      "g": 154,
+      "b": 204
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S137",
+    "name_zh": "Azur Blue",
+    "hex": "#5981C1",
+    "rgb": {
+      "r": 89,
+      "g": 129,
+      "b": 193
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S138",
+    "name_zh": "Cornflower Blue",
+    "hex": "#4166B0",
+    "rgb": {
+      "r": 65,
+      "g": 102,
+      "b": 176
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S139",
+    "name_zh": "Forget Me Not",
+    "hex": "#475FAB",
+    "rgb": {
+      "r": 71,
+      "g": 95,
+      "b": 171
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S140",
+    "name_zh": "Indigo",
+    "hex": "#374593",
+    "rgb": {
+      "r": 55,
+      "g": 69,
+      "b": 147
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S141",
+    "name_zh": "Horizon Blue",
+    "hex": "#3D56A5",
+    "rgb": {
+      "r": 61,
+      "g": 86,
+      "b": 165
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S142",
+    "name_zh": "Cobolt",
+    "hex": "#294299",
+    "rgb": {
+      "r": 41,
+      "g": 66,
+      "b": 153
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S143",
+    "name_zh": "Royal Blue",
+    "hex": "#25268A",
+    "rgb": {
+      "r": 37,
+      "g": 38,
+      "b": 138
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S144",
+    "name_zh": "Marine",
+    "hex": "#1A2F6F",
+    "rgb": {
+      "r": 26,
+      "g": 47,
+      "b": 111
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S145",
+    "name_zh": "Pale Yellow Moss",
+    "hex": "#D3C95D",
+    "rgb": {
+      "r": 211,
+      "g": 201,
+      "b": 93
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S146",
+    "name_zh": "Bloodrose Red",
+    "hex": "#510918",
+    "rgb": {
+      "r": 81,
+      "g": 9,
+      "b": 24
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S147",
+    "name_zh": "Spearmint",
+    "hex": "#64B39E",
+    "rgb": {
+      "r": 100,
+      "g": 179,
+      "b": 158
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S148",
+    "name_zh": "Mocha",
+    "hex": "#634338",
+    "rgb": {
+      "r": 99,
+      "g": 67,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S149",
+    "name_zh": "Creme",
+    "hex": "#EDD39E",
+    "rgb": {
+      "r": 237,
+      "g": 211,
+      "b": 158
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S150",
+    "name_zh": "Iris Violet",
+    "hex": "#6963AB",
+    "rgb": {
+      "r": 105,
+      "g": 99,
+      "b": 171
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S151",
+    "name_zh": "Forrest Green",
+    "hex": "#2B3F1F",
+    "rgb": {
+      "r": 43,
+      "g": 63,
+      "b": 31
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S152",
+    "name_zh": "Lilac",
+    "hex": "#9791C5",
+    "rgb": {
+      "r": 151,
+      "g": 145,
+      "b": 197
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S153",
+    "name_zh": "Pale Lilac",
+    "hex": "#B8BDE0",
+    "rgb": {
+      "r": 184,
+      "g": 189,
+      "b": 224
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S154",
+    "name_zh": "Sahara Sand",
+    "hex": "#F9C898",
+    "rgb": {
+      "r": 249,
+      "g": 200,
+      "b": 152
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S155",
+    "name_zh": "Sunkissed Teint",
+    "hex": "#C39069",
+    "rgb": {
+      "r": 195,
+      "g": 144,
+      "b": 105
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S156",
+    "name_zh": "Steel Grey",
+    "hex": "#44505B",
+    "rgb": {
+      "r": 68,
+      "g": 80,
+      "b": 91
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S157",
+    "name_zh": "Iron Grey",
+    "hex": "#3E4955",
+    "rgb": {
+      "r": 62,
+      "g": 73,
+      "b": 85
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S158",
+    "name_zh": "Pepper",
+    "hex": "#202830",
+    "rgb": {
+      "r": 32,
+      "g": 40,
+      "b": 48
+    }
+  },
+  {
+    "brand": "Artkal",
+    "code": "S159",
+    "name_zh": "Oslo Gray",
+    "hex": "#888B8D",
+    "rgb": {
+      "r": 136,
+      "g": 139,
+      "b": 141
+    }
+  }
+]

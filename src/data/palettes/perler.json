@@ -1,0 +1,629 @@
+[
+  {
+    "brand": "Perler",
+    "code": "P01",
+    "name_zh": "白色",
+    "hex": "#F1F1F1",
+    "rgb": {
+      "r": 241,
+      "g": 241,
+      "b": 241
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P81",
+    "name_zh": "浅灰色",
+    "hex": "#EEE3CF",
+    "rgb": {
+      "r": 238,
+      "g": 227,
+      "b": 207
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P17",
+    "name_zh": "灰色",
+    "hex": "#8A8D91",
+    "rgb": {
+      "r": 138,
+      "g": 141,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P105",
+    "name_zh": "银色 / 珍珠银",
+    "hex": "#777B81",
+    "rgb": {
+      "r": 119,
+      "g": 123,
+      "b": 129
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P92",
+    "name_zh": "深灰色",
+    "hex": "#4D5156",
+    "rgb": {
+      "r": 77,
+      "g": 81,
+      "b": 86
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P18",
+    "name_zh": "黑色",
+    "hex": "#2E2F32",
+    "rgb": {
+      "r": 46,
+      "g": 47,
+      "b": 50
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P100",
+    "name_zh": "珍珠珊瑚色",
+    "hex": "#F97E79",
+    "rgb": {
+      "r": 249,
+      "g": 126,
+      "b": 121
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P104",
+    "name_zh": "珍珠浅粉色",
+    "hex": "#D7A8A2",
+    "rgb": {
+      "r": 215,
+      "g": 168,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P20",
+    "name_zh": "锈色",
+    "hex": "#8C372C",
+    "rgb": {
+      "r": 140,
+      "g": 55,
+      "b": 44
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P33",
+    "name_zh": "桃色",
+    "hex": "#EEBAB2",
+    "rgb": {
+      "r": 238,
+      "g": 186,
+      "b": 178
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P12",
+    "name_zh": "棕色",
+    "hex": "#513931",
+    "rgb": {
+      "r": 81,
+      "g": 57,
+      "b": 49
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P04",
+    "name_zh": "橙色",
+    "hex": "#ED6120",
+    "rgb": {
+      "r": 237,
+      "g": 97,
+      "b": 32
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P35",
+    "name_zh": "棕褐色",
+    "hex": "#BC9371",
+    "rgb": {
+      "r": 188,
+      "g": 147,
+      "b": 113
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P98",
+    "name_zh": "沙色",
+    "hex": "#E4B690",
+    "rgb": {
+      "r": 228,
+      "g": 182,
+      "b": 144
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P48",
+    "name_zh": "霓虹橙",
+    "hex": "#FF7700",
+    "rgb": {
+      "r": 255,
+      "g": 119,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P85",
+    "name_zh": "金色",
+    "hex": "#BB7634",
+    "rgb": {
+      "r": 187,
+      "g": 118,
+      "b": 52
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P90",
+    "name_zh": "奶油糖色",
+    "hex": "#D48437",
+    "rgb": {
+      "r": 212,
+      "g": 132,
+      "b": 55
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P21",
+    "name_zh": "浅棕色",
+    "hex": "#815D34",
+    "rgb": {
+      "r": 129,
+      "g": 93,
+      "b": 52
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P57",
+    "name_zh": "切达色",
+    "hex": "#F1AA0C",
+    "rgb": {
+      "r": 241,
+      "g": 170,
+      "b": 12
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P03",
+    "name_zh": "黄色",
+    "hex": "#ECD800",
+    "rgb": {
+      "r": 236,
+      "g": 216,
+      "b": 0
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P103",
+    "name_zh": "珍珠黄",
+    "hex": "#CAC033",
+    "rgb": {
+      "r": 202,
+      "g": 192,
+      "b": 51
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P02",
+    "name_zh": "奶油色 / 米色",
+    "hex": "#E0DEA9",
+    "rgb": {
+      "r": 224,
+      "g": 222,
+      "b": 169
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P56",
+    "name_zh": "淡黄色",
+    "hex": "#FEF875",
+    "rgb": {
+      "r": 254,
+      "g": 248,
+      "b": 117
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P47",
+    "name_zh": "霓虹黄",
+    "hex": "#DCE002",
+    "rgb": {
+      "r": 220,
+      "g": 224,
+      "b": 2
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P97",
+    "name_zh": "仙人掌果色",
+    "hex": "#BDDA01",
+    "rgb": {
+      "r": 189,
+      "g": 218,
+      "b": 1
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P75",
+    "name_zh": "发光绿",
+    "hex": "#BEC696",
+    "rgb": {
+      "r": 190,
+      "g": 198,
+      "b": 150
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P61",
+    "name_zh": "猕猴桃绿",
+    "hex": "#6CBE13",
+    "rgb": {
+      "r": 108,
+      "g": 190,
+      "b": 19
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P80",
+    "name_zh": "亮绿色",
+    "hex": "#4FAD42",
+    "rgb": {
+      "r": 79,
+      "g": 173,
+      "b": 66
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P53",
+    "name_zh": "淡绿色",
+    "hex": "#76C882",
+    "rgb": {
+      "r": 118,
+      "g": 200,
+      "b": 130
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P102",
+    "name_zh": "珍珠绿",
+    "hex": "#84B791",
+    "rgb": {
+      "r": 132,
+      "g": 183,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P10",
+    "name_zh": "深绿色",
+    "hex": "#1C753E",
+    "rgb": {
+      "r": 28,
+      "g": 117,
+      "b": 62
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P49",
+    "name_zh": "霓虹绿",
+    "hex": "#019E43",
+    "rgb": {
+      "r": 1,
+      "g": 158,
+      "b": 67
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P179",
+    "name_zh": "常青绿",
+    "hex": "#114938",
+    "rgb": {
+      "r": 17,
+      "g": 73,
+      "b": 56
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P11",
+    "name_zh": "浅绿色",
+    "hex": "#56BA9F",
+    "rgb": {
+      "r": 86,
+      "g": 186,
+      "b": 159
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P101",
+    "name_zh": "珍珠浅蓝色",
+    "hex": "#7AAEA2",
+    "rgb": {
+      "r": 122,
+      "g": 174,
+      "b": 162
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P91",
+    "name_zh": "鹦鹉绿",
+    "hex": "#067C81",
+    "rgb": {
+      "r": 6,
+      "g": 124,
+      "b": 129
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P58",
+    "name_zh": "牙膏色",
+    "hex": "#93C8D4",
+    "rgb": {
+      "r": 147,
+      "g": 200,
+      "b": 212
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P52",
+    "name_zh": "淡蓝色",
+    "hex": "#5390D1",
+    "rgb": {
+      "r": 83,
+      "g": 144,
+      "b": 209
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P09",
+    "name_zh": "浅蓝色",
+    "hex": "#3370C0",
+    "rgb": {
+      "r": 51,
+      "g": 112,
+      "b": 192
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P70",
+    "name_zh": "长春花蓝",
+    "hex": "#647CBE",
+    "rgb": {
+      "r": 100,
+      "g": 124,
+      "b": 190
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P93",
+    "name_zh": "蓝莓奶油色",
+    "hex": "#8297D9",
+    "rgb": {
+      "r": 130,
+      "g": 151,
+      "b": 217
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P08",
+    "name_zh": "深蓝色",
+    "hex": "#2B3F87",
+    "rgb": {
+      "r": 43,
+      "g": 63,
+      "b": 135
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P54",
+    "name_zh": "淡薰衣草色",
+    "hex": "#8A72C1",
+    "rgb": {
+      "r": 138,
+      "g": 114,
+      "b": 193
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P07",
+    "name_zh": "紫色",
+    "hex": "#604089",
+    "rgb": {
+      "r": 96,
+      "g": 64,
+      "b": 137
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P60",
+    "name_zh": "梅子色",
+    "hex": "#A24B9C",
+    "rgb": {
+      "r": 162,
+      "g": 75,
+      "b": 156
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P79",
+    "name_zh": "浅粉色",
+    "hex": "#F6B3DD",
+    "rgb": {
+      "r": 246,
+      "g": 179,
+      "b": 221
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P83",
+    "name_zh": "粉色",
+    "hex": "#E44892",
+    "rgb": {
+      "r": 228,
+      "g": 72,
+      "b": 146
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P06",
+    "name_zh": "泡泡糖色",
+    "hex": "#DD669B",
+    "rgb": {
+      "r": 221,
+      "g": 102,
+      "b": 155
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P50",
+    "name_zh": "霓虹粉",
+    "hex": "#FF3991",
+    "rgb": {
+      "r": 255,
+      "g": 57,
+      "b": 145
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P88",
+    "name_zh": "覆盆子色",
+    "hex": "#A53061",
+    "rgb": {
+      "r": 165,
+      "g": 48,
+      "b": 97
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P38",
+    "name_zh": "洋红色",
+    "hex": "#F22A7B",
+    "rgb": {
+      "r": 242,
+      "g": 42,
+      "b": 123
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P96",
+    "name_zh": "蔓越莓色",
+    "hex": "#801922",
+    "rgb": {
+      "r": 128,
+      "g": 25,
+      "b": 34
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P05",
+    "name_zh": "红色",
+    "hex": "#F01820",
+    "rgb": {
+      "r": 240,
+      "g": 24,
+      "b": 32
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P59",
+    "name_zh": "热珊瑚色",
+    "hex": "#FF3851",
+    "rgb": {
+      "r": 255,
+      "g": 56,
+      "b": 81
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P63",
+    "name_zh": "腮红色",
+    "hex": "#FF8285",
+    "rgb": {
+      "r": 255,
+      "g": 130,
+      "b": 133
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P62",
+    "name_zh": "青绿色/青色",
+    "hex": "#2B89C6",
+    "rgb": {
+      "r": 43,
+      "g": 137,
+      "b": 198
+    }
+  },
+  {
+    "brand": "Perler",
+    "code": "P82",
+    "name_zh": "浅薰衣草色/薰衣草色",
+    "hex": "#AD98D4",
+    "rgb": {
+      "r": 173,
+      "g": 152,
+      "b": 212
+    }
+  }
+]
